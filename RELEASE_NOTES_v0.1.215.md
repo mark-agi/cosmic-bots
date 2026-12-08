@@ -13,8 +13,8 @@
   - Driven by our 3-layer evolutionary architecture: `<25ms` deterministic multi-language spec-contract AST auditor, independent cross-model adversarial blind review, and closed-loop Bayesian causal self-evolution.
 - **Knowledge Base + Active Long-Term Memory Natively Fused (`24/24 = 100.0%`, P50 `1.41ms`)**:
   - Drop PDFs, Word docs, Excel spreadsheets (materialized as local DuckDB tables for zero arithmetic hallucination), and Markdown notes into **Cosmic Space**; active recall automatically remembers your preferences, active projects, and updated decisions with strict Scope ACL isolation.
-- **Millisecond Dual-Model Voice Call Engine**:
-  - Local Apple Silicon MLX Fast-Talker (`Qwen3-1.7B-4bit`) hits **`204ms` P50 TTFT** (`255ms` first clause), TTS LRU cache hits in **`3ms`** (**`293ms`** cached E2E first audio), and CN/Global dual-hub streaming TTS failover achieves **`100% HTTP 200`** with `20/20` multilingual routing.
+- **Real-Time Dual-Model Voice Engine**:
+  - Seamless conversational responsiveness paired with background frontier tool execution: **`20/20 (100%)`** multilingual routing, clean spoken filtering (zero markdown readout), **`3/3`** spoken reasoning accuracy, and **`100% HTTP 200`** dual-hub CN/Global failover.
 - **Full Native 1M–2M Context + "Change the World" Ultra/Max Thinking**:
   - Zero silent context truncation. Unlocks true `GPT-6.2-Sol Ultra` and `Claude Opus 5.5 Max + 128K adaptive thinking`.
 - **106 Real Executable Plugins + Local Cosmic vLLM Integration**.

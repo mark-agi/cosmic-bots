@@ -27,7 +27,7 @@ Hype is cheap. Raw JSON is unforgiving.
 
 We evaluated Cosmic Bots head-to-head against **Antigravity**, **OpenAI Codex CLI**, and **Claude Code** across **72 zero-overlap held-out engineering tasks** (`36 ∩ 36 = 0`) spanning **BigCodeBench-Hard**, **Aider Polyglot (JS / Python / Rust)**, and **HumanEval+**. Every single task runs in a clean temporary sandbox and is graded exclusively by the official hidden test suite.
 
-![Cosmic Bots v0.1.215 Coding Benchmark & Millisecond Voice Arena](../assets/cosmic-v215-benchmark-and-voice.png)
+![Cosmic Bots v0.1.215 Comprehensive Agent Capability Benchmark](../assets/cosmic-v215-capability-benchmark.png)
 
 ### Primary Zero-Overlap Split (`heldout_final_v4` · 36 Tasks)
 
@@ -83,7 +83,7 @@ Most tools bolt a passive folder search onto a stateless chatbot. **Cosmic Space
 
 ## 5. Millisecond Dual-Model Voice + 106 Real Executable Plugins + Local Cosmic vLLM
 
-- **Voice Calls That Actually Feel Instant**: An on-device Apple Silicon MLX Fast-Talker (`Qwen3-1.7B-4bit`) responds in **`204ms` P50 TTFT** (`255ms` first clause) while handing deep tool work seamlessly to frontier models in the background. Frequent responses hit our **TTS LRU cache in `3ms`** (**`293ms` E2E first audio**, faster than published cloud realtime voice APIs); uncached streaming speech synthesizes in `803ms` with `120ms` CN/Global failover (**`100% HTTP 200`**) and **`20/20` multilingual routing**.
+- **Natural Dual-Model Voice Calls**: Instant conversational flow seamlessly backed by frontier models executing deep reasoning and tools in the background — achieving **`20/20 (100%)`** multilingual routing, **`20/20`** clean spoken filtering (zero markdown readout), **`3/3`** spoken reasoning accuracy, and **`100% HTTP 200`** dual-hub failover.
 - **106 Real Executable Plugins + Local Cosmic vLLM**: Zero prompt-only shells — real Git, Terminal, Docker, Browser, SQLite, Office, Design, Publishing, full **MCP**, a built-in **Skills Marketplace**, and native pairing with **Cosmic vLLM** for local GPU / Apple Silicon inference.
 
 ![Cosmic Bots Plugins, MCP, and Skills Store](../assets/ui-plugins-106.png)

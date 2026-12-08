@@ -11,7 +11,7 @@
 [![Version](https://img.shields.io/badge/Release-v0.1.215-0ea5e9?style=for-the-badge)](https://github.com/mark-agi/cosmic-bots/releases/tag/v0.1.215)
 [![Coding Benchmark](https://img.shields.io/badge/Coding_heldout__final__v4-94.4%25_(34%2F36)-10b981?style=for-the-badge)](#-verified-benchmarks-reproducible)
 [![Memory Recall](https://img.shields.io/badge/Active_Long--Term_Memory-100%25_(24%2F24_·_1.4ms)-6366f1?style=for-the-badge)](#-cosmic-space-knowledge-base--active-long-term-memory)
-[![Voice TTFT](https://img.shields.io/badge/Voice_Fast--Talker-204ms_P50-f59e0b?style=for-the-badge)](#-millisecond-dual-model-voice-engine)
+[![Voice Routing](https://img.shields.io/badge/Multilingual_Voice-20%2F20_(100%25)-f59e0b?style=for-the-badge)](#-real-time-voice-engine)
 [![Plugins](https://img.shields.io/badge/Real_Executable_Plugins-106-ec4899?style=for-the-badge)](#-106-real-executable-plugins--local-vllm)
 [![License](https://img.shields.io/badge/License-Apache_2.0-slate?style=for-the-badge)](./LICENSE)
 
@@ -30,7 +30,7 @@ Most AI tools make you choose between two broken extremes: cold developer CLIs t
 - **WeChat-Style Multi-Agent Desktop Workspace**: Add specialized AI friends (*Full-Stack Architect, Deep Researcher, Growth Strategist, Voice Companion*), create multi-agent group chats, and sync across your Mac, Windows PC, and Linux machines.
 - **Self-Evolving Agent Framework (`61.1% → 94.4%`)**: Combines a `<25ms` deterministic multi-language spec-contract AST auditor, independent cross-model adversarial blind review, and closed-loop Bayesian causal self-evolution — so your agents genuinely get sharper over time instead of repeating the same bugs.
 - **Knowledge Base + Active Long-Term Memory, Natively Fused (`24/24 = 100%`, P50 `1.41ms`)**: **Cosmic Space** fuses your local documents (PDF, Word, Excel via DuckDB, Markdown, meeting transcripts) directly into every agent's active long-term memory. The longer you use it, the better it knows your taste, ongoing projects, and reversed decisions — automatically.
-- **Millisecond Dual-Model Voice Calls**: Local Apple Silicon MLX Fast-Talker (`Qwen3-1.7B-4bit`, **`204ms` P50 TTFT**) handles instant speech while frontier models execute deep reasoning and tool calls in the background, backed by a **`3ms`** TTS LRU cache (**`293ms`** cached E2E first audio) and **`100% HTTP 200`** dual-hub CN/Global failover.
+- **Real-Time Dual-Model Voice Calls**: Natural on-device + frontier voice conversation with **`20/20 (100%)`** multilingual routing, clean spoken filtering (zero raw markdown read aloud), **`3/3`** spoken reasoning accuracy, and **`100% HTTP 200`** dual-hub CN/Global failover.
 - **Full Native 1M–2M Zero-Truncation Context + "Change the World" Ultra/Max Thinking**: Unlocks genuine maximum reasoning (`GPT-6.2-Sol Ultra`, `Claude Opus 5.5 Max + 128K adaptive thinking`, `Gemini`, `DeepSeek`, plus local **Cosmic vLLM**) with zero silent context cuts.
 - **106 Real Executable Plugins**: Git, Terminal, Docker, Browser automation, SQLite, Office suites, Design tools, Publishing, and Local LLM acceleration — zero fake prompt-wrapper shells.
 
@@ -67,7 +67,7 @@ python3 benchmarks/summarize_results.py
 ```
 
 <p align="center">
-  <img src="./assets/cosmic-v215-benchmark-and-voice.png" alt="Cosmic Bots v0.1.215 Coding Benchmark & Millisecond Voice Arena" width="100%" />
+  <img src="./assets/cosmic-v215-capability-benchmark.png" alt="Cosmic Bots v0.1.215 Comprehensive Agent Capability Benchmark" width="100%" />
 </p>
 
 ### 1. Primary Zero-Overlap Coding Split (`heldout_final_v4` · 36 Tasks)
@@ -155,13 +155,12 @@ Traditional knowledge bases sit passively until you manually search exact keywor
 
 ---
 
-## Millisecond Dual-Model Voice Engine
+## Real-Time Voice Engine
 
-Built-in real-time voice calls split latency-critical conversation from heavy tool execution:
+Built-in real-time voice calls pair instant conversational responsiveness with seamless background frontier reasoning and tool execution:
 
-- **Local Fast-Talker (`Cosmic vLLM` / Apple Silicon MLX `Qwen3-1.7B-4bit`)**: Speaks in **`204ms` P50 TTFT** (`255ms` first spoken clause) completely on-device.
-- **3ms TTS LRU Cache + Dual-Hub Cloud Streaming**: Cached conversational turns hit in **`3ms` P50** (**`293ms` E2E first audio**, faster than published cloud realtime APIs); uncached streaming TTS delivers first audio chunk in **`803ms` P50** with automatic `120ms` CN/Global failover (**`100% HTTP 200`**).
-- **20-Turn Multilingual Voice Arena**: **`20/20` (`100%`)** routing accuracy, **`20/20` (`100%`)** clean spoken output (zero raw markdown read aloud), and **`3/3` (`100%`)** spoken reasoning accuracy.
+- **20-Turn Multilingual Voice Evaluation**: **`20/20` (`100%`)** multilingual routing accuracy, **`20/20` (`100%`)** clean spoken output (zero markdown symbols read aloud), and **`3/3` (`100%`)** spoken reasoning accuracy.
+- **Instant Local + Cloud Resilience**: On-device Apple Silicon fast-response acceleration plus automatic dual-hub CN/Global streaming TTS failover (**`100% HTTP 200`**).
 
 ---
 

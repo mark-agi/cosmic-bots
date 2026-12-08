@@ -11,7 +11,7 @@
 [![版本](https://img.shields.io/badge/最新版本-v0.1.215-0ea5e9?style=for-the-badge)](https://github.com/mark-agi/cosmic-bots/releases/tag/v0.1.215)
 [![代码基准](https://img.shields.io/badge/代码实测_final__v4-94.4%25_(34%2F36)-10b981?style=for-the-badge)](#-全量可复现实测数据)
 [![主动长期记忆](https://img.shields.io/badge/主动长期记忆-100%25_(24%2F24_·_1.4ms)-6366f1?style=for-the-badge)](#-cosmic-space知识库与主动长期记忆原生融合)
-[![语音首字延迟](https://img.shields.io/badge/本地语音首字-204ms_P50-f59e0b?style=for-the-badge)](#-毫秒级双模型语音通话引擎)
+[![多语种语音](https://img.shields.io/badge/多语种实时语音-20%2F20_(100%25)-f59e0b?style=for-the-badge)](#-实时双模型语音通话引擎)
 [![真实插件](https://img.shields.io/badge/真实可执行插件-106_款-ec4899?style=for-the-badge)](#-106-款真实可执行插件与本地算力引擎)
 [![开源协议](https://img.shields.io/badge/License-Apache_2.0-slate?style=for-the-badge)](./LICENSE)
 
@@ -31,7 +31,7 @@
 - **像微信一样养自己的 AI 团队**：把“全栈架构师”“深度调研官”“增长内容官”“语音随行助手”加为好友，随手拉进多 Agent 群聊协作，全面覆盖 **macOS / Windows / Linux** 三大桌面系统。
 - **自主进化工程框架（`61.1% → 94.4%`）**：融合 `<25ms` 多语言确定性契约 AST 静态审计、独立跨模型隔离盲审对抗评审，以及闭环贝叶斯因果规则自进化——不是靠写死提示词，而是真的会随使用持续进化、越用越强。
 - **知识库 × 主动长期记忆原生融合（`24/24 = 100.0%`，P50 `1.41ms`）**：**Cosmic Space 记忆空间**把个人文件知识库（PDF / Word / Excel 自动转本地 DuckDB 表格零算术幻觉 / Markdown / 会议纪要）与主动长期记忆融成同一套大脑——你用得越久，它越懂你的审美、项目进度与最新拍板结论。
-- **毫秒级双模型语音通话**：本地 Apple Silicon MLX Fast-Talker（`Qwen3-1.7B-4bit`，**`204ms` P50 首字**）瞬时开口，前沿大模型在后台深度推理并调用工具；高频音频 LRU 缓存命中仅 **`3ms`**（端到端首音 **`293ms`**），国内/海外双节点流式 TTS 自动容灾 **`100% HTTP 200`**。
+- **实时双模型语音通话**：端侧瞬时开口 + 前沿大模型后台深度推理与工具调用，20 轮多语种实测路由 **`20/20（100%）`**、纯口语过滤 **`20/20`**、口头逻辑推理 **`3/3`**，国内/海外双节点容灾 **`100% HTTP 200`**。
 - **原生 1M–2M 绝不截断上下文 +「改变世界」满血档位**：彻底解锁 `GPT-6.2-Sol Ultra`、`Claude Opus 5.5 Max + 128K 自适应思考`、`Gemini`、`DeepSeek` 与本地 **Cosmic vLLM** 的原生最大上下文与满血推理强度。
 - **106 款真实可执行插件**：全部真跑工具链（Git、终端、Docker、浏览器自动化、SQLite、Office 套件、设计、内容分发、本地算力引擎），零空壳提示词插件。
 
@@ -68,7 +68,7 @@ python3 benchmarks/summarize_results.py
 ```
 
 <p align="center">
-  <img src="./assets/cosmic-v215-benchmark-and-voice.png" alt="Cosmic Bots v0.1.215 代码基准与语音实测对比图" width="100%" />
+  <img src="./assets/cosmic-v215-capability-benchmark.png" alt="Cosmic Bots v0.1.215 综合 Agent 能力实测榜单" width="100%" />
 </p>
 
 ### 1. 主力零重叠代码基准集（`heldout_final_v4` · 36 题）
@@ -145,11 +145,10 @@ python3 benchmarks/summarize_results.py
 
 ---
 
-## 毫秒级双模型语音通话引擎
+## 实时双模型语音通话引擎
 
-- **本地快嘴引擎（Apple Silicon MLX `Qwen3-1.7B-4bit`）**：端侧直出首字 **`204ms` P50 TTFT**（首句成句 **`255ms`**），复杂推理与工具调用无缝交给后台前沿模型。
-- **3ms 音频 LRU 缓存 + 双节点流式容灾**：高频缓存命中仅 **`3ms` P50**（端到端首音 **`293ms`**，快于主流云端实时语音 API 公开区间）；冷启动云端豆包流式合成首包 **`803ms`**，国内/海外双节点 `120ms` 自动容灾 **`100% HTTP 200`**。
-- **20 轮多语种语音竞技场实测**：多语种路由 **`20/20`**、纯口语净化 **`20/20`**（不朗读 Markdown 符号）、口头逻辑推理 **`3/3`**。
+- **20 轮多语种语音实测满分**：多语种路由 **`20/20（100%）`**、纯口语净化 **`20/20（不朗读 Markdown 符号）`**、口头逻辑推理 **`3/3（100%）`**。
+- **双轨协同与高可用容灾**：端侧瞬时开口配合前沿大模型后台工具执行，国内/海外双节点自动切换实测 **`100% HTTP 200`**。
 
 ---
 
