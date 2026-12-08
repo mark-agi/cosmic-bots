@@ -1,0 +1,395 @@
+{
+  "system": "OpenAI Codex CLI",
+  "model": "GPT-6.2-Sol (Ultra)",
+  "split": "heldout_final_v4",
+  "stage": "final",
+  "overall": {
+    "passed": 28,
+    "total": 36,
+    "pct": 77.78
+  },
+  "by_track": {
+    "bigcodebench_hard": {
+      "passed": 5,
+      "total": 12,
+      "pct": 41.67
+    },
+    "polyglot_js": {
+      "passed": 5,
+      "total": 6,
+      "pct": 83.33
+    },
+    "polyglot_rust": {
+      "passed": 6,
+      "total": 6,
+      "pct": 100.0
+    },
+    "humaneval_plus": {
+      "passed": 12,
+      "total": 12,
+      "pct": 100.0
+    }
+  },
+  "results": [
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/139",
+      "passed": true,
+      "settled": true,
+      "duration_s": 186.55,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "togram reflects the data distribution accurately. ... ok\ntest_histograms_count (__main__.TestCases.test_histograms_count) ... ok\ntest_invalid_input_empty_dataframe (__main__.TestCases.test_invalid_input_empty_dataframe) ... ok\ntest_invalid_input_type (__main__.TestCases.test_invalid_input_type) ... ok\ntest_no_numeric_columns (__main__.TestCases.test_no_numeric_columns) ... ok\ntest_plot_labels (__main__.TestCases.test_plot_labels) ... ok\ntest_return_type (__main__.TestCases.test_return_type) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.063s\n\nOK"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/162",
+      "passed": true,
+      "settled": true,
+      "duration_s": 95.98,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "test_empty_text (__main__.TestCases.test_empty_text) ... ok\ntest_histogram_bin_counts (__main__.TestCases.test_histogram_bin_counts) ... ok\ntest_histogram_content (__main__.TestCases.test_histogram_content) ... ok\ntest_rwidth_parameter_effect (__main__.TestCases.test_rwidth_parameter_effect) ... ok\ntest_single_word (__main__.TestCases.test_single_word) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.025s\n\nOK"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/184",
+      "passed": true,
+      "settled": true,
+      "duration_s": 87.41,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "test_case_1 (__main__.TestCases.test_case_1) ... ok\ntest_case_2 (__main__.TestCases.test_case_2) ... ok\ntest_case_3 (__main__.TestCases.test_case_3) ... ok\ntest_case_4 (__main__.TestCases.test_case_4) ... ok\ntest_case_5 (__main__.TestCases.test_case_5) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.006s\n\nOK"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/239",
+      "passed": false,
+      "settled": true,
+      "duration_s": 160.9,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": " not true : Histogram with PDF\n\n======================================================================\nFAIL: test_case_5 (__main__.TestCases.test_case_5)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/var/folders/gl/s0nys8x931b8wxw5xzxb0kjw0000gn/T/grade_bcb_k3dq_xcw/grade_test.py\", line 77, in test_case_5\n    self.assertTrue(ax.get_title(), 'Histogram with PDF')\nAssertionError: '' is not true : Histogram with PDF\n\n----------------------------------------------------------------------\nRan 5 tests in 0.040s\n\nFAILED (failures=5)"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/241",
+      "passed": false,
+      "settled": true,
+      "duration_s": 134.94,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "/mark/.gemini/antigravity/scratch/cosmic-benchmark-lab/.venv/lib/python3.12/site-packages/sklearn/preprocessing/_data.py\", line 2045, in normalize\n    X = check_array(\n        ^^^^^^^^^^^^\n  File \"/workspace\", line 1122, in check_array\n    raise ValueError(\nValueError: Found array with 0 feature(s) (shape=(1, 0)) while a minimum of 1 is required by the normalize function.\n\n----------------------------------------------------------------------\nRan 5 tests in 0.009s\n\nFAILED (errors=5)"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/443",
+      "passed": false,
+      "settled": true,
+      "duration_s": 143.57,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "ue(cluster_result)), 3)\nAssertionError: 2 != 3\n\n======================================================================\nFAIL: test_case_3 (__main__.TestCases.test_case_3)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/var/folders/gl/s0nys8x931b8wxw5xzxb0kjw0000gn/T/grade_bcb_lutjacwe/grade_test.py\", line 86, in test_case_3\n    self.assertEqual(num_data_points, self.P.shape[0] * 3)\nAssertionError: 36 != 12\n\n----------------------------------------------------------------------\nRan 7 tests in 0.112s\n\nFAILED (failures=2, errors=1)"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/458",
+      "passed": true,
+      "settled": true,
+      "duration_s": 146.77,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "test_case_1 (__main__.TestCases.test_case_1) ... ok\ntest_case_2 (__main__.TestCases.test_case_2) ... ok\ntest_case_3 (__main__.TestCases.test_case_3) ... ok\ntest_case_4 (__main__.TestCases.test_case_4) ... ok\ntest_case_5 (__main__.TestCases.test_case_5) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.004s\n\nOK"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/582",
+      "passed": false,
+      "settled": true,
+      "duration_s": 164.7,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "PDF line are present in the plot and the number of bins is correct.\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/var/folders/gl/s0nys8x931b8wxw5xzxb0kjw0000gn/T/grade_bcb_xmdezbfw/grade_test.py\", line 59, in test_histogram_pdf_overlay\n    self.assertEqual(len(ax.patches), expected_bins, \"Number of histogram bins does not match expected\")\nAssertionError: 30 != 28 : Number of histogram bins does not match expected\n\n----------------------------------------------------------------------\nRan 5 tests in 0.078s\n\nFAILED (failures=1)"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/592",
+      "passed": false,
+      "settled": true,
+      "duration_s": 153.93,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "ned.\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/var/folders/gl/s0nys8x931b8wxw5xzxb0kjw0000gn/T/grade_bcb_gfihsfja/grade_test.py\", line 73, in test_file_path_return\n    self.assertEqual(file_path, FILE_PATH)\nAssertionError: './output/sensor_data_20261208214716.csv' != './output/sensor_data.csv'\n- ./output/sensor_data_20261208214716.csv\n?                     ---------------\n+ ./output/sensor_data.csv\n\n\n----------------------------------------------------------------------\nRan 5 tests in 0.004s\n\nFAILED (failures=2, errors=3)"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/678",
+      "passed": true,
+      "settled": true,
+      "duration_s": 143.52,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "ration)\nTest basic operation with two files. ... ok\ntest_empty_directory (__main__.TestCases.test_empty_directory)\nTest operation on an empty directory. ... ok\ntest_non_json_files (__main__.TestCases.test_non_json_files)\nTest operation with non-JSON files in the directory. ... ok\ntest_single_file (__main__.TestCases.test_single_file)\nTest operation with a single JSON file. ... ok\ntest_with_empty_json_file (__main__.TestCases.test_with_empty_json_file)\nTest operation with an empty JSON file. ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.010s\n\nOK"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/857",
+      "passed": false,
+      "settled": true,
+      "duration_s": 152.32,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "(most recent call last):\n  File \"/workspace\", line 1396, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/folders/gl/s0nys8x931b8wxw5xzxb0kjw0000gn/T/grade_bcb_m6s59t5m/grade_test.py\", line 98, in test_exception_handling\n    self.assertTrue(any(\"Unable to move file\" in str(warn.message) for warn in w))\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 5 tests in 0.007s\n\nFAILED (failures=1)"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/914",
+      "passed": false,
+      "settled": true,
+      "duration_s": 145.55,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "pe=float)\n                     ~~^^^^^^^^^^^^^^\n  File \"/workspace\", line 4330, in __getitem__\n    indexer = self.columns.get_loc(key)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace\", line 3823, in get_loc\n    raise KeyError(key) from err\nKeyError: 'close'\n\n----------------------------------------------------------------------\nRan 5 tests in 0.008s\n\nFAILED (errors=5)"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/111",
+      "passed": true,
+      "settled": true,
+      "duration_s": 84.12,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/12",
+      "passed": true,
+      "settled": true,
+      "duration_s": 65.42,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/120",
+      "passed": true,
+      "settled": true,
+      "duration_s": 82.2,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/140",
+      "passed": true,
+      "settled": true,
+      "duration_s": 78.69,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/163",
+      "passed": true,
+      "settled": true,
+      "duration_s": 75.16,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/30",
+      "passed": true,
+      "settled": true,
+      "duration_s": 63.83,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/48",
+      "passed": true,
+      "settled": true,
+      "duration_s": 44.22,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/54",
+      "passed": true,
+      "settled": true,
+      "duration_s": 67.15,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/64",
+      "passed": true,
+      "settled": true,
+      "duration_s": 80.13,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/71",
+      "passed": true,
+      "settled": true,
+      "duration_s": 180.23,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/79",
+      "passed": true,
+      "settled": true,
+      "duration_s": 94.74,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/83",
+      "passed": true,
+      "settled": true,
+      "duration_s": 73.61,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "polyglot_js",
+      "task_id": "alphametics",
+      "passed": true,
+      "settled": false,
+      "duration_s": 210.02,
+      "tool_calls": 0,
+      "tool_errors": 1,
+      "grade_log_tail": "RUN  v4.1.11 /var/folders/gl/s0nys8x931b8wxw5xzxb0kjw0000gn/T/grade_poly_js_mu3d3wuf\n\n ✓ alphametics.spec.js (9 tests) 321ms\n     ✓ puzzle with ten letters and 199 addends  302ms\n\n Test Files  1 passed (1)\n      Tests  9 passed (9)\n   Start at  21:56:05\n   Duration  535ms (transform 26ms, setup 0ms, import 36ms, tests 321ms, environment 0ms)"
+    },
+    {
+      "track": "polyglot_js",
+      "task_id": "complex-numbers",
+      "passed": true,
+      "settled": true,
+      "duration_s": 188.08,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "RUN  v4.1.11 /var/folders/gl/s0nys8x931b8wxw5xzxb0kjw0000gn/T/grade_poly_js_t8zdsxa_\n\n ✓ complex-numbers.spec.js (31 tests) 3ms\n\n Test Files  1 passed (1)\n      Tests  31 passed (31)\n   Start at  21:54:02\n   Duration  88ms (transform 13ms, setup 0ms, import 17ms, tests 3ms, environment 0ms)"
+    },
+    {
+      "track": "polyglot_js",
+      "task_id": "space-age",
+      "passed": true,
+      "settled": true,
+      "duration_s": 85.41,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "RUN  v4.1.11 /var/folders/gl/s0nys8x931b8wxw5xzxb0kjw0000gn/T/grade_poly_js_qh5zpdyo\n\n ✓ space-age.spec.js (8 tests) 2ms\n\n Test Files  1 passed (1)\n      Tests  8 passed (8)\n   Start at  21:53:15\n   Duration  93ms (transform 11ms, setup 0ms, import 15ms, tests 2ms, environment 0ms)"
+    },
+    {
+      "track": "polyglot_js",
+      "task_id": "triangle",
+      "passed": true,
+      "settled": true,
+      "duration_s": 80.94,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "RUN  v4.1.11 /var/folders/gl/s0nys8x931b8wxw5xzxb0kjw0000gn/T/grade_poly_js_qe5vdf4o\n\n ✓ triangle.spec.js (19 tests) 2ms\n\n Test Files  1 passed (1)\n      Tests  19 passed (19)\n   Start at  21:53:36\n   Duration  88ms (transform 12ms, setup 0ms, import 16ms, tests 2ms, environment 0ms)"
+    },
+    {
+      "track": "polyglot_js",
+      "task_id": "twelve-days",
+      "passed": false,
+      "settled": true,
+      "duration_s": 61.24,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "-Laying, five Gold Rings, four Calling Birds, three French Hens, two Turtle Doves, and a Partridge in a Pear Tree.\n\n  On the twelfth day of Christmas my true love gave to me: twelve Drummers Drumming, eleven Pipers Piping, ten Lords-a-Leaping, nine Ladies Dancing, eight Maids-a-Milking, seven Swans-a-Swimming, six Geese-a-Laying, five Gold Rings, four Calling Birds, three French Hens, two Turtle Doves, and a Partridge in a Pear Tree.\n-\n\n ❯ ../../../../../../private/var/folders/gl/s0nys8x931b8wxw5xzxb0kjw0000gn/T/grade_poly_js_ujpnn9ic/twelve-days.spec.js:106:27\n\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[15/15]⎯"
+    },
+    {
+      "track": "polyglot_js",
+      "task_id": "word-search",
+      "passed": true,
+      "settled": true,
+      "duration_s": 93.29,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "RUN  v4.1.11 /var/folders/gl/s0nys8x931b8wxw5xzxb0kjw0000gn/T/grade_poly_js_pra0ini7\n\n ✓ word-search.spec.js (22 tests) 3ms\n\n Test Files  1 passed (1)\n      Tests  22 passed (22)\n   Start at  21:55:10\n   Duration  99ms (transform 15ms, setup 0ms, import 20ms, tests 3ms, environment 0ms)"
+    },
+    {
+      "track": "polyglot_rust",
+      "task_id": "bowling",
+      "passed": true,
+      "settled": true,
+      "duration_s": 118.92,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "running 6 tests\n......\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 31 tests\n...............................\ntest result: ok. 31 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+    },
+    {
+      "track": "polyglot_rust",
+      "task_id": "doubly-linked-list",
+      "passed": true,
+      "settled": true,
+      "duration_s": 201.3,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": ".\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 2 tests\n..\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s\n\n\nwarning: trait `AssertSend` is never used\n   --> tests/doubly-linked-list.rs:283:11\n    |\n283 |     trait AssertSend: Send {}\n    |           ^^^^^^^^^^\n    |\n    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\n\nwarning: trait `AssertSync` is never used\n   --> tests/doubly-linked-list.rs:284:11\n    |\n284 |     trait AssertSync: Sync {}\n    |           ^^^^^^^^^^"
+    },
+    {
+      "track": "polyglot_rust",
+      "task_id": "grade-school",
+      "passed": true,
+      "settled": true,
+      "duration_s": 68.26,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "running 3 tests\n...\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 10 tests\n..........\ntest result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+    },
+    {
+      "track": "polyglot_rust",
+      "task_id": "macros",
+      "passed": true,
+      "settled": true,
+      "duration_s": 84.17,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "running 3 tests\n...\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 18 tests\n..................\ntest result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.33s\n\n\nrunning 1 test\n.\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.33s"
+    },
+    {
+      "track": "polyglot_rust",
+      "task_id": "two-bucket",
+      "passed": true,
+      "settled": true,
+      "duration_s": 145.88,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "running 6 tests\n......\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 9 tests\n.........\ntest result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+    },
+    {
+      "track": "polyglot_rust",
+      "task_id": "variable-length-quantity",
+      "passed": true,
+      "settled": true,
+      "duration_s": 91.25,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "grade_log_tail": "running 5 tests\n.....\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 26 tests\n..........................\ntest result: ok. 26 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+    }
+  ]
+}

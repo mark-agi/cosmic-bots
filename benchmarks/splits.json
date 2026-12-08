@@ -1,0 +1,94 @@
+{
+  "heldout_final_v4": {
+    "bigcodebench_hard": [
+      "BigCodeBench/592",
+      "BigCodeBench/139",
+      "BigCodeBench/239",
+      "BigCodeBench/241",
+      "BigCodeBench/184",
+      "BigCodeBench/857",
+      "BigCodeBench/443",
+      "BigCodeBench/162",
+      "BigCodeBench/458",
+      "BigCodeBench/678",
+      "BigCodeBench/914",
+      "BigCodeBench/582"
+    ],
+    "polyglot_js": [
+      "complex-numbers",
+      "space-age",
+      "triangle",
+      "alphametics",
+      "twelve-days",
+      "word-search"
+    ],
+    "polyglot_rust": [
+      "bowling",
+      "grade-school",
+      "doubly-linked-list",
+      "variable-length-quantity",
+      "two-bucket",
+      "macros"
+    ],
+    "humaneval_plus": [
+      "HumanEval/71",
+      "HumanEval/83",
+      "HumanEval/140",
+      "HumanEval/48",
+      "HumanEval/163",
+      "HumanEval/54",
+      "HumanEval/111",
+      "HumanEval/120",
+      "HumanEval/64",
+      "HumanEval/79",
+      "HumanEval/30",
+      "HumanEval/12"
+    ]
+  },
+  "heldout_reserve_v2": {
+    "bigcodebench_hard": [
+      "BigCodeBench/1039",
+      "BigCodeBench/1085",
+      "BigCodeBench/897",
+      "BigCodeBench/124",
+      "BigCodeBench/567",
+      "BigCodeBench/129",
+      "BigCodeBench/19",
+      "BigCodeBench/952",
+      "BigCodeBench/999",
+      "BigCodeBench/274",
+      "BigCodeBench/1124",
+      "BigCodeBench/636"
+    ],
+    "polyglot_python": [
+      "paasio",
+      "proverb",
+      "simple-linked-list",
+      "variable-length-quantity",
+      "wordy",
+      "zipper",
+      "beer-song",
+      "bottle-song"
+    ],
+    "polyglot_rust": [
+      "scale-generator",
+      "luhn-from",
+      "xorcism",
+      "decimal"
+    ],
+    "humaneval_plus": [
+      "HumanEval/4",
+      "HumanEval/16",
+      "HumanEval/102",
+      "HumanEval/36",
+      "HumanEval/128",
+      "HumanEval/46",
+      "HumanEval/94",
+      "HumanEval/130",
+      "HumanEval/152",
+      "HumanEval/123",
+      "HumanEval/14",
+      "HumanEval/24"
+    ]
+  }
+}

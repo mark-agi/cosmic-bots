@@ -1,0 +1,395 @@
+{
+  "system": "Cosmic Bots v0.1.205",
+  "model": "Prior Baseline",
+  "split": "heldout_reserve_v2",
+  "stage": "final",
+  "overall": {
+    "passed": 30,
+    "total": 36,
+    "pct": 83.33
+  },
+  "by_track": {
+    "bigcodebench_hard": {
+      "passed": 8,
+      "total": 12,
+      "pct": 66.67
+    },
+    "polyglot_python": {
+      "passed": 7,
+      "total": 8,
+      "pct": 87.5
+    },
+    "polyglot_rust": {
+      "passed": 3,
+      "total": 4,
+      "pct": 75.0
+    },
+    "humaneval_plus": {
+      "passed": 12,
+      "total": 12,
+      "pct": 100.0
+    }
+  },
+  "results": [
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/1039",
+      "passed": false,
+      "settled": true,
+      "duration_s": 205.9,
+      "tool_calls": 10,
+      "tool_errors": 1,
+      "grade_log_tail": "in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/folders/gl/s0nys8x931b8wxw5xzxb0kjw0000gn/T/grade_bcb_8uuncgrt/grade_test.py\", line 137, in test_file_not_found\n    mock_secure_socket.close.assert_called()\n  File \"/workspace\", line 918, in assert_called\n    raise AssertionError(msg)\nAssertionError: Expected 'close' to have been called.\n\n----------------------------------------------------------------------\nRan 5 tests in 0.007s\n\nFAILED (failures=3)"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/1085",
+      "passed": true,
+      "settled": true,
+      "duration_s": 62.74,
+      "tool_calls": 6,
+      "tool_errors": 0,
+      "grade_log_tail": " correct count and ordering of words. ... ok\ntest_empty_text (__main__.TestCases.test_empty_text)\nTest the function with an empty string. Expect an empty list and a chart with no bars. ... ok\ntest_punctuation (__main__.TestCases.test_punctuation)\nTest the function with a text containing punctuations. Expect punctuations to be removed. ... ok\ntest_single_word (__main__.TestCases.test_single_word)\nTest the function with a text containing a single word repeated. Expect the word with its count. ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.016s\n\nOK"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/1124",
+      "passed": true,
+      "settled": true,
+      "duration_s": 154.34,
+      "tool_calls": 7,
+      "tool_errors": 0,
+      "grade_log_tail": "test_malformed_url (__main__.TestCases.test_malformed_url) ... ok\ntest_multiple_urls_in_string (__main__.TestCases.test_multiple_urls_in_string) ... ok\ntest_non_existent_website (__main__.TestCases.test_non_existent_website) ... ok\ntest_string_without_urls (__main__.TestCases.test_string_without_urls) ... ok\ntest_url_with_no_title_tag (__main__.TestCases.test_url_with_no_title_tag) ... ok\ntest_valid_url_with_title (__main__.TestCases.test_valid_url_with_title) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nOK"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/124",
+      "passed": false,
+      "settled": true,
+      "duration_s": 57.95,
+      "tool_calls": 8,
+      "tool_errors": 1,
+      "grade_log_tail": "qual(bar_heights, expect, \"DataFrame contents should match the expected output\")\nAssertionError: Lists differ: [np.float64(0.0), np.float64(0.0), np.floa[1670 chars]0.0)] != [2.0, 2.0, 1.0, 0.0, 0.0, 1.0, 0.0, 1.0, 0[53 chars] 2.0]\n\nFirst differing element 0:\nnp.float64(0.0)\n2.0\n\nFirst list contains 81 additional elements.\nFirst extra element 20:\nnp.float64(0.0)\n\nDiff is 2180 characters long. Set self.maxDiff to None to see it. : DataFrame contents should match the expected output\n\n----------------------------------------------------------------------\nRan 6 tests in 0.060s\n\nFAILED (failures=1)"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/129",
+      "passed": true,
+      "settled": true,
+      "duration_s": 148.83,
+      "tool_calls": 6,
+      "tool_errors": 0,
+      "grade_log_tail": "test_empty_page (__main__.TestCases.test_empty_page) ... ok\ntest_http_error (__main__.TestCases.test_http_error) ... ok\ntest_invalid_url (__main__.TestCases.test_invalid_url) ... ok\ntest_non_html_content (__main__.TestCases.test_non_html_content) ... ok\ntest_return_type (__main__.TestCases.test_return_type) ... ok\ntest_return_type_with_complex_data (__main__.TestCases.test_return_type_with_complex_data) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.003s\n\nOK"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/19",
+      "passed": true,
+      "settled": true,
+      "duration_s": 48.1,
+      "tool_calls": 5,
+      "tool_errors": 0,
+      "grade_log_tail": "t_file_integrity_in_zip (__main__.TestCases.test_file_integrity_in_zip)\nCheck that files zipped are intact and readable. ... ok\ntest_multiple_files_zip (__main__.TestCases.test_multiple_files_zip)\nTest zipping a directory with multiple files. ... ok\ntest_non_existent_directory (__main__.TestCases.test_non_existent_directory)\nTest behavior when the specified directory does not exist. ... ok\ntest_single_file_zip (__main__.TestCases.test_single_file_zip)\nTest zipping a directory with one file. ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.004s\n\nOK"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/274",
+      "passed": false,
+      "settled": true,
+      "duration_s": 126.87,
+      "tool_calls": 13,
+      "tool_errors": 1,
+      "grade_log_tail": "ON')\n  File \"/var/folders/gl/s0nys8x931b8wxw5xzxb0kjw0000gn/T/grade_bcb_xd2ydnrd/grade_test.py\", line 82, in _respond\n    self.send_header('Content-Type', 'text/plain')\n  File \"/workspace\", line 526, in send_header\n    if self.request_version != 'HTTP/0.9':\n       ^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'EmailRequestHandler' object has no attribute 'request_version'. Did you mean: 'server_version'?\n\n----------------------------------------------------------------------\nRan 6 tests in 0.006s\n\nFAILED (errors=6)"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/567",
+      "passed": false,
+      "settled": true,
+      "duration_s": 65.29,
+      "tool_calls": 8,
+      "tool_errors": 0,
+      "grade_log_tail": ".assertListEqual(list(ax.get_xticks()), [7])\nAssertionError: Lists differ: [np.float64(6.4), np.float64(6.60000000000[116 chars]005)] != [7]\n\nFirst differing element 0:\nnp.float64(6.4)\n7\n\nFirst list contains 6 additional elements.\nFirst extra element 1:\nnp.float64(6.6000000000000005)\n\n+ [7]\n- [np.float64(6.4),\n-  np.float64(6.6000000000000005),\n-  np.float64(6.800000000000001),\n-  np.float64(7.0),\n-  np.float64(7.2),\n-  np.float64(7.4),\n-  np.float64(7.6000000000000005)]\n\n----------------------------------------------------------------------\nRan 5 tests in 0.008s\n\nFAILED (failures=1, errors=4)"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/636",
+      "passed": true,
+      "settled": true,
+      "duration_s": 37.49,
+      "tool_calls": 7,
+      "tool_errors": 1,
+      "grade_log_tail": "test_case_1 (__main__.TestCases.test_case_1) ... ok\ntest_case_2 (__main__.TestCases.test_case_2) ... ok\ntest_case_3 (__main__.TestCases.test_case_3) ... ok\ntest_case_4 (__main__.TestCases.test_case_4) ... ok\ntest_case_5 (__main__.TestCases.test_case_5) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.028s\n\nOK"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/897",
+      "passed": true,
+      "settled": true,
+      "duration_s": 39.25,
+      "tool_calls": 5,
+      "tool_errors": 0,
+      "grade_log_tail": "test_case_1 (__main__.TestCases.test_case_1) ... ok\ntest_case_2 (__main__.TestCases.test_case_2) ... ok\ntest_case_3 (__main__.TestCases.test_case_3) ... ok\ntest_case_4 (__main__.TestCases.test_case_4) ... ok\ntest_case_5 (__main__.TestCases.test_case_5) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.029s\n\nOK"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/952",
+      "passed": true,
+      "settled": true,
+      "duration_s": 153.94,
+      "tool_calls": 14,
+      "tool_errors": 1,
+      "grade_log_tail": "_.TestCases.test_case_1) ... ok\ntest_case_10 (__main__.TestCases.test_case_10) ... ok\ntest_case_2 (__main__.TestCases.test_case_2) ... ok\ntest_case_3 (__main__.TestCases.test_case_3) ... ok\ntest_case_4 (__main__.TestCases.test_case_4) ... ok\ntest_case_5 (__main__.TestCases.test_case_5) ... ok\ntest_case_6 (__main__.TestCases.test_case_6) ... ok\ntest_case_7 (__main__.TestCases.test_case_7) ... ok\ntest_case_8 (__main__.TestCases.test_case_8) ... ok\ntest_case_9 (__main__.TestCases.test_case_9) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.004s\n\nOK"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/999",
+      "passed": true,
+      "settled": true,
+      "duration_s": 117.01,
+      "tool_calls": 15,
+      "tool_errors": 1,
+      "grade_log_tail": "f each category in the CSV file. ... ok\ntest_count_names_data2 (__main__.TestCases.test_count_names_data2)\nTest that the function counts the occurrences of each name in the CSV file. ... ok\ntest_count_names_data3 (__main__.TestCases.test_count_names_data3)\nTest that the function counts the occurrences of each name in the CSV file. ... ok\ntest_non_existent_column (__main__.TestCases.test_non_existent_column)\nTest that the function raises an exception when the specified column does not exist. ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.003s\n\nOK"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/102",
+      "passed": true,
+      "settled": true,
+      "duration_s": 72.96,
+      "tool_calls": 9,
+      "tool_errors": 1,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/123",
+      "passed": true,
+      "settled": true,
+      "duration_s": 25.44,
+      "tool_calls": 4,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/128",
+      "passed": true,
+      "settled": true,
+      "duration_s": 63.48,
+      "tool_calls": 7,
+      "tool_errors": 2,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/130",
+      "passed": true,
+      "settled": true,
+      "duration_s": 30.03,
+      "tool_calls": 4,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/14",
+      "passed": true,
+      "settled": true,
+      "duration_s": 23.1,
+      "tool_calls": 3,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/152",
+      "passed": true,
+      "settled": true,
+      "duration_s": 21.2,
+      "tool_calls": 2,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/16",
+      "passed": true,
+      "settled": true,
+      "duration_s": 19.26,
+      "tool_calls": 3,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/24",
+      "passed": true,
+      "settled": true,
+      "duration_s": 20.16,
+      "tool_calls": 2,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/36",
+      "passed": true,
+      "settled": true,
+      "duration_s": 34.27,
+      "tool_calls": 3,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/4",
+      "passed": true,
+      "settled": true,
+      "duration_s": 25.47,
+      "tool_calls": 2,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/46",
+      "passed": true,
+      "settled": true,
+      "duration_s": 48.63,
+      "tool_calls": 7,
+      "tool_errors": 1,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/94",
+      "passed": true,
+      "settled": true,
+      "duration_s": 47.66,
+      "tool_calls": 5,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "polyglot_python",
+      "task_id": "beer-song",
+      "passed": true,
+      "settled": true,
+      "duration_s": 98.32,
+      "tool_calls": 15,
+      "tool_errors": 1,
+      "grade_log_tail": "........                                                                 [100%]\n8 passed in 0.00s"
+    },
+    {
+      "track": "polyglot_python",
+      "task_id": "bottle-song",
+      "passed": true,
+      "settled": true,
+      "duration_s": 58.98,
+      "tool_calls": 6,
+      "tool_errors": 0,
+      "grade_log_tail": ".......                                                                  [100%]\n7 passed in 0.00s"
+    },
+    {
+      "track": "polyglot_python",
+      "task_id": "paasio",
+      "passed": false,
+      "settled": true,
+      "duration_s": 96.77,
+      "tool_calls": 8,
+      "tool_errors": 0,
+      "grade_log_tail": "al/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/importlib/__init__.py:90: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\npaasio_test.py:6: in <module>\n    from test_utils import MockSock, MockFile, MockException, ZEN, SuperMock\nE   ModuleNotFoundError: No module named 'test_utils'\n=========================== short test summary info ============================\nERROR paasio_test.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 error in 0.04s"
+    },
+    {
+      "track": "polyglot_python",
+      "task_id": "proverb",
+      "passed": true,
+      "settled": true,
+      "duration_s": 41.76,
+      "tool_calls": 7,
+      "tool_errors": 1,
+      "grade_log_tail": "........                                                                 [100%]\n8 passed in 0.00s"
+    },
+    {
+      "track": "polyglot_python",
+      "task_id": "simple-linked-list",
+      "passed": true,
+      "settled": true,
+      "duration_s": 35.84,
+      "tool_calls": 4,
+      "tool_errors": 0,
+      "grade_log_tail": "....................                                                     [100%]\n20 passed in 0.01s"
+    },
+    {
+      "track": "polyglot_python",
+      "task_id": "variable-length-quantity",
+      "passed": true,
+      "settled": true,
+      "duration_s": 41.65,
+      "tool_calls": 5,
+      "tool_errors": 0,
+      "grade_log_tail": "..........................                                               [100%]\n26 passed in 0.01s"
+    },
+    {
+      "track": "polyglot_python",
+      "task_id": "wordy",
+      "passed": true,
+      "settled": true,
+      "duration_s": 93.76,
+      "tool_calls": 5,
+      "tool_errors": 0,
+      "grade_log_tail": ".........................                                                [100%]\n25 passed in 0.01s"
+    },
+    {
+      "track": "polyglot_python",
+      "task_id": "zipper",
+      "passed": true,
+      "settled": true,
+      "duration_s": 44.7,
+      "tool_calls": 7,
+      "tool_errors": 0,
+      "grade_log_tail": "..............                                                           [100%]\n14 passed in 0.01s"
+    },
+    {
+      "track": "polyglot_rust",
+      "task_id": "decimal",
+      "passed": false,
+      "settled": true,
+      "duration_s": 138.94,
+      "tool_calls": 6,
+      "tool_errors": 0,
+      "grade_log_tail": "` from `Decimal`\n   --> tests/decimal.rs:293:31\n    |\n293 |     assert_eq!(decimal(\"1.1\") - decimal(\"0.1\"), decimal(\"1.0\"))\n    |                -------------- ^ -------------- Decimal\n    |                |\n    |                Decimal\n    |\nnote: `Decimal` does not implement `Sub`\n   --> src/lib.rs:2:1\n    |\n  2 | pub struct Decimal {\n    | ^^^^^^^^^^^^^^^^^^ `Decimal` is defined in another crate\n\nSome errors have detailed explanations: E0277, E0369.\nFor more information about an error, try `rustc --explain E0277`.\nerror: could not compile `decimal` (test \"decimal\") due to 78 previous errors"
+    },
+    {
+      "track": "polyglot_rust",
+      "task_id": "luhn-from",
+      "passed": true,
+      "settled": true,
+      "duration_s": 31.37,
+      "tool_calls": 3,
+      "tool_errors": 1,
+      "grade_log_tail": "running 11 tests\n...........\ntest result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 14 tests\n..............\ntest result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+    },
+    {
+      "track": "polyglot_rust",
+      "task_id": "scale-generator",
+      "passed": true,
+      "settled": true,
+      "duration_s": 51.69,
+      "tool_calls": 3,
+      "tool_errors": 1,
+      "grade_log_tail": "running 3 tests\n...\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 17 tests\n.................\ntest result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+    },
+    {
+      "track": "polyglot_rust",
+      "task_id": "xorcism",
+      "passed": true,
+      "settled": true,
+      "duration_s": 201.99,
+      "tool_calls": 14,
+      "tool_errors": 0,
+      "grade_log_tail": "running 4 tests\n....\ntest result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 77 tests\n.............................................................................\ntest result: ok. 77 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+    }
+  ]
+}

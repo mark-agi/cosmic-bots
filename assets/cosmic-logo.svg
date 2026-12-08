@@ -1,0 +1,23 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="112" fill="url(#cosmicBg)"/>
+  <rect x="10" y="10" width="492" height="492" rx="102" stroke="#60A5FA" stroke-opacity="0.28" stroke-width="4"/>
+  <rect x="104" y="164" width="304" height="40" rx="8" fill="url(#cosmicBar)"/>
+  <rect x="104" y="236" width="304" height="40" rx="8" fill="url(#cosmicBar)"/>
+  <rect x="104" y="308" width="304" height="40" rx="8" fill="url(#cosmicBar)"/>
+  <rect x="316" y="176" width="68" height="16" rx="4" fill="#2563EB"/>
+  <rect x="316" y="248" width="68" height="16" rx="4" fill="#0B0F1A"/>
+  <rect x="316" y="320" width="68" height="16" rx="4" fill="#0B0F1A"/>
+  <defs>
+    <linearGradient id="cosmicBg" x1="48" y1="32" x2="464" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#13264D"/>
+      <stop offset="0.55" stop-color="#0B1222"/>
+      <stop offset="1" stop-color="#070B14"/>
+    </linearGradient>
+    <linearGradient id="cosmicBar" x1="104" y1="256" x2="408" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#94A3B8" stop-opacity="0.32"/>
+      <stop offset="0.26" stop-color="#E2E8F0"/>
+      <stop offset="0.7" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F8FAFC"/>
+    </linearGradient>
+  </defs>
+</svg>

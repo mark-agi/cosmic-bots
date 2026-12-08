@@ -1,0 +1,560 @@
+{
+  "measuredAt": "2026-12-08T16:20:02.433Z",
+  "dualStatus": {
+    "ok": true,
+    "architecture": "dual-model-sync",
+    "fastTalker": {
+      "configured": true,
+      "provider": "cosmic-vllm-local",
+      "model": "Qwen3-1.7B-MLX-4bit",
+      "local": true
+    },
+    "sttLanguages": [
+      {
+        "id": "auto",
+        "label": "Auto Multilingual",
+        "nativeLabel": "多语自动",
+        "bcp47": "auto",
+        "iso639": "",
+        "doubaoCode": "auto"
+      },
+      {
+        "id": "zh-CN",
+        "label": "Chinese (Simplified)",
+        "nativeLabel": "中文",
+        "bcp47": "zh-CN",
+        "iso639": "zh",
+        "doubaoCode": "zh-CN"
+      },
+      {
+        "id": "zh-EN",
+        "label": "Chinese + English",
+        "nativeLabel": "中英混合",
+        "bcp47": "zh-CN",
+        "iso639": "",
+        "doubaoCode": "auto"
+      },
+      {
+        "id": "zh-TW",
+        "label": "Chinese (Traditional)",
+        "nativeLabel": "繁體中文",
+        "bcp47": "zh-TW",
+        "iso639": "zh",
+        "doubaoCode": "zh-TW"
+      },
+      {
+        "id": "en-US",
+        "label": "English",
+        "nativeLabel": "English",
+        "bcp47": "en-US",
+        "iso639": "en",
+        "doubaoCode": "en-US"
+      },
+      {
+        "id": "ja-JP",
+        "label": "Japanese",
+        "nativeLabel": "日本語",
+        "bcp47": "ja-JP",
+        "iso639": "ja",
+        "doubaoCode": "ja-JP"
+      },
+      {
+        "id": "ko-KR",
+        "label": "Korean",
+        "nativeLabel": "한국어",
+        "bcp47": "ko-KR",
+        "iso639": "ko",
+        "doubaoCode": "ko-KR"
+      },
+      {
+        "id": "es-ES",
+        "label": "Spanish",
+        "nativeLabel": "Español",
+        "bcp47": "es-ES",
+        "iso639": "es",
+        "doubaoCode": "es-ES"
+      },
+      {
+        "id": "fr-FR",
+        "label": "French",
+        "nativeLabel": "Français",
+        "bcp47": "fr-FR",
+        "iso639": "fr",
+        "doubaoCode": "fr-FR"
+      },
+      {
+        "id": "de-DE",
+        "label": "German",
+        "nativeLabel": "Deutsch",
+        "bcp47": "de-DE",
+        "iso639": "de",
+        "doubaoCode": "de-DE"
+      },
+      {
+        "id": "ru-RU",
+        "label": "Russian",
+        "nativeLabel": "Русский",
+        "bcp47": "ru-RU",
+        "iso639": "ru",
+        "doubaoCode": "ru-RU"
+      },
+      {
+        "id": "pt-BR",
+        "label": "Portuguese",
+        "nativeLabel": "Português",
+        "bcp47": "pt-BR",
+        "iso639": "pt",
+        "doubaoCode": "pt-BR"
+      },
+      {
+        "id": "ar-SA",
+        "label": "Arabic",
+        "nativeLabel": "العربية",
+        "bcp47": "ar-SA",
+        "iso639": "ar",
+        "doubaoCode": "ar-SA"
+      }
+    ]
+  },
+  "cnFailoverCheck": {
+    "ok": true,
+    "edition": "cn",
+    "engine": "cosmic-doubao-stream",
+    "firstChunkMs": 1687,
+    "bytes": 27117
+  },
+  "accuracy": {
+    "totalTurns": 20,
+    "routeAccuracy": "20/20 (100.0%)",
+    "categoryAccuracy": "20/20 (100.0%)",
+    "liveModelResponseRate": "20/20 (100.0%)",
+    "pureSpokenFormatRate": "20/20 (100.0%)",
+    "voiceReasoningAccuracy": "3/3 (100.0%)"
+  },
+  "latencyMs": {
+    "fastTalkerTtft": {
+      "p50": 204,
+      "p95": 443
+    },
+    "fastTalkerFirstClause": {
+      "p50": 255,
+      "p95": 528
+    },
+    "ttsCloudStreamFirstChunk": {
+      "p50": 803,
+      "p95": 1452,
+      "all200": true
+    },
+    "ttsLruCacheHit": {
+      "p50": 3,
+      "p95": 10
+    },
+    "ttsLocalAppleSilicon": {
+      "p50": 1860,
+      "p95": 2288
+    },
+    "e2eFirstAudioEstimateMs": {
+      "cosmicLocalAppleSiliconModeP50": 2150,
+      "cosmicCachedGreetingP50": 293,
+      "cosmicCloudDoubaoStreamP50": 1093
+    }
+  },
+  "turnResults": [
+    {
+      "id": "v01",
+      "lang": "zh",
+      "routeOk": true,
+      "catOk": true,
+      "spokenOk": true,
+      "cleanOk": true,
+      "logicOk": null,
+      "firstDeltaMs": 136,
+      "firstClauseMs": 165,
+      "totalMs": 542,
+      "fastModel": "cosmic-vllm-local:Qwen3-1.7B-MLX-4bit",
+      "reply": "你好！我在呢，有什么可以帮你的吗？"
+    },
+    {
+      "id": "v02",
+      "lang": "en",
+      "routeOk": true,
+      "catOk": true,
+      "spokenOk": true,
+      "cleanOk": true,
+      "logicOk": null,
+      "firstDeltaMs": 206,
+      "firstClauseMs": 275,
+      "totalMs": 1796,
+      "fastModel": "cosmic-vllm-local:Qwen3-1.7B-MLX-4bit",
+      "reply": "Yes! I'm here. How can I assist you today?"
+    },
+    {
+      "id": "v03",
+      "lang": "zh",
+      "routeOk": true,
+      "catOk": true,
+      "spokenOk": true,
+      "cleanOk": true,
+      "logicOk": null,
+      "firstDeltaMs": 443,
+      "firstClauseMs": 528,
+      "totalMs": 1081,
+      "fastModel": "cosmic-vllm-local:Qwen3-1.7B-MLX-4bit",
+      "reply": "不客气，今天也辛苦了，祝你一路平安！"
+    },
+    {
+      "id": "v04",
+      "lang": "ja",
+      "routeOk": true,
+      "catOk": true,
+      "spokenOk": true,
+      "cleanOk": true,
+      "logicOk": null,
+      "firstDeltaMs": 161,
+      "firstClauseMs": 251,
+      "totalMs": 890,
+      "fastModel": "cosmic-vllm-local:Qwen3-1.7B-MLX-4bit",
+      "reply": "はい、聞こえます。おはようございます。"
+    },
+    {
+      "id": "v05",
+      "lang": "ko",
+      "routeOk": true,
+      "catOk": true,
+      "spokenOk": true,
+      "cleanOk": true,
+      "logicOk": null,
+      "firstDeltaMs": 154,
+      "firstClauseMs": 196,
+      "totalMs": 922,
+      "fastModel": "cosmic-vllm-local:Qwen3-1.7B-MLX-4bit",
+      "reply": "안녕하세요! 오늘은 흠집어도 즐거운 날이군요. 😊"
+    },
+    {
+      "id": "v06",
+      "lang": "zh",
+      "routeOk": true,
+      "catOk": true,
+      "spokenOk": true,
+      "cleanOk": true,
+      "logicOk": true,
+      "firstDeltaMs": 238,
+      "firstClauseMs": 334,
+      "totalMs": 915,
+      "fastModel": "cosmic-vllm-local:Qwen3-1.7B-MLX-4bit",
+      "reply": "27乘以14等于378。"
+    },
+    {
+      "id": "v07",
+      "lang": "en",
+      "routeOk": true,
+      "catOk": true,
+      "spokenOk": true,
+      "cleanOk": true,
+      "logicOk": true,
+      "firstDeltaMs": 184,
+      "firstClauseMs": 216,
+      "totalMs": 642,
+      "fastModel": "cosmic-vllm-local:Qwen3-1.7B-MLX-4bit",
+      "reply": "The capital of Japan is Tokyo."
+    },
+    {
+      "id": "v08",
+      "lang": "zh",
+      "routeOk": true,
+      "catOk": true,
+      "spokenOk": true,
+      "cleanOk": true,
+      "logicOk": null,
+      "firstDeltaMs": 180,
+      "firstClauseMs": 208,
+      "totalMs": 849,
+      "fastModel": "cosmic-vllm-local:Qwen3-1.7B-MLX-4bit",
+      "reply": "TCP 是面向连接的，UDP 是无连接的。"
+    },
+    {
+      "id": "v09",
+      "lang": "zh-EN",
+      "routeOk": true,
+      "catOk": true,
+      "spokenOk": true,
+      "cleanOk": true,
+      "logicOk": null,
+      "firstDeltaMs": 214,
+      "firstClauseMs": 255,
+      "totalMs": 1669,
+      "fastModel": "cosmic-vllm-local:Qwen3-1.7B-MLX-4bit",
+      "reply": "KV Cache 是一种存储模型中键值对（Key-Value）的缓存机制，用来存储之前对话中用户提到的关键词和对应的值，这样可以减少重复计算，提高效率。"
+    },
+    {
+      "id": "v10",
+      "lang": "en",
+      "routeOk": true,
+      "catOk": true,
+      "spokenOk": true,
+      "cleanOk": true,
+      "logicOk": true,
+      "firstDeltaMs": 226,
+      "firstClauseMs": 250,
+      "totalMs": 1174,
+      "fastModel": "cosmic-vllm-local:Qwen3-1.7B-MLX-4bit",
+      "reply": "Alice is taller than Bob, who is taller than Carol, so Carol is the shortest."
+    },
+    {
+      "id": "v11",
+      "lang": "zh",
+      "routeOk": true,
+      "catOk": true,
+      "spokenOk": true,
+      "cleanOk": true,
+      "logicOk": null,
+      "firstDeltaMs": 374,
+      "firstClauseMs": 407,
+      "totalMs": 2068,
+      "fastModel": "cosmic-vllm-local:Qwen3-1.7B-MLX-4bit",
+      "reply": "好的，我将为您做一份关于RTX 5090和H200算力卡的深度调研报告。首先，我需要获取这两款显卡的详细技术参数和市场表现数据。正在立即执行中..."
+    },
+    {
+      "id": "v12",
+      "lang": "en",
+      "routeOk": true,
+      "catOk": true,
+      "spokenOk": true,
+      "cleanOk": true,
+      "logicOk": null,
+      "firstDeltaMs": 203,
+      "firstClauseMs": 278,
+      "totalMs": 1435,
+      "fastModel": "cosmic-vllm-local:Qwen3-1.7B-MLX-4bit",
+      "reply": "I'm running deep research to compare GPT-6.2-Sol and Claude Opus 5.5. Let me get"
+    },
+    {
+      "id": "v13",
+      "lang": "zh",
+      "routeOk": true,
+      "catOk": true,
+      "spokenOk": true,
+      "cleanOk": true,
+      "logicOk": null,
+      "firstDeltaMs": 159,
+      "firstClauseMs": 215,
+      "totalMs": 881,
+      "fastModel": "cosmic-vllm-local:Qwen3-1.7B-MLX-4bit",
+      "reply": "我帮你下载 B站视频并提取音频，正在获取该视频的详细信息，请稍等。"
+    },
+    {
+      "id": "v14",
+      "lang": "en",
+      "routeOk": true,
+      "catOk": true,
+      "spokenOk": true,
+      "cleanOk": true,
+      "logicOk": null,
+      "firstDeltaMs": 204,
+      "firstClauseMs": 223,
+      "totalMs": 873,
+      "fastModel": "cosmic-vllm-local:Qwen3-1.7B-MLX-4bit",
+      "reply": "Downloading the YouTube talk into your workspace... I'm fetching the MP3 file no"
+    },
+    {
+      "id": "v15",
+      "lang": "zh",
+      "routeOk": true,
+      "catOk": true,
+      "spokenOk": true,
+      "cleanOk": true,
+      "logicOk": null,
+      "firstDeltaMs": 201,
+      "firstClauseMs": 260,
+      "totalMs": 2052,
+      "fastModel": "cosmic-vllm-local:Qwen3-1.7B-MLX-4bit",
+      "reply": "今天深圳的最新天气是晴天，气温25℃。英伟达股价目前为180美元。Deep Worker正在为您实时获取最新天气和股价信息。"
+    },
+    {
+      "id": "v16",
+      "lang": "en",
+      "routeOk": true,
+      "catOk": true,
+      "spokenOk": true,
+      "cleanOk": true,
+      "logicOk": null,
+      "firstDeltaMs": 191,
+      "firstClauseMs": 252,
+      "totalMs": 1238,
+      "fastModel": "cosmic-vllm-local:Qwen3-1.7B-MLX-4bit",
+      "reply": "I'm searching for the latest Rust 1.90 release notes. The Deep Worker is fetchin"
+    },
+    {
+      "id": "v17",
+      "lang": "zh",
+      "routeOk": true,
+      "catOk": true,
+      "spokenOk": true,
+      "cleanOk": true,
+      "logicOk": null,
+      "firstDeltaMs": 256,
+      "firstClauseMs": 317,
+      "totalMs": 1453,
+      "fastModel": "cosmic-vllm-local:Qwen3-1.7B-MLX-4bit",
+      "reply": "I'll help you fix the bug in server/index.ts and run the unit tests. The Deep Wo"
+    },
+    {
+      "id": "v18",
+      "lang": "en",
+      "routeOk": true,
+      "catOk": true,
+      "spokenOk": true,
+      "cleanOk": true,
+      "logicOk": null,
+      "firstDeltaMs": 455,
+      "firstClauseMs": 536,
+      "totalMs": 3001,
+      "fastModel": "cosmic-vllm-local:Qwen3-1.7B-MLX-4bit",
+      "reply": "Sure, let's refactor our authentication middleware and run tests. The background"
+    },
+    {
+      "id": "v19",
+      "lang": "zh",
+      "routeOk": true,
+      "catOk": true,
+      "spokenOk": true,
+      "cleanOk": true,
+      "logicOk": null,
+      "firstDeltaMs": 348,
+      "firstClauseMs": 417,
+      "totalMs": 3262,
+      "fastModel": "cosmic-vllm-local:Qwen3-1.7B-MLX-4bit",
+      "reply": "好的，我将打开浏览器截屏并查看控制台报错。请稍等，正在执行验证操作。"
+    },
+    {
+      "id": "v20",
+      "lang": "zh",
+      "routeOk": true,
+      "catOk": true,
+      "spokenOk": true,
+      "cleanOk": true,
+      "logicOk": null,
+      "firstDeltaMs": 333,
+      "firstClauseMs": 409,
+      "totalMs": 3476,
+      "fastModel": "cosmic-vllm-local:Qwen3-1.7B-MLX-4bit",
+      "reply": "请详细分析、拆解并规划下个季度 CosmicAGI 的开源社区增长、产品定价和海外推广策略。当前正在获取相关数据和市场分析结果，以确保策略制定的准确性。"
+    }
+  ],
+  "ttsCold": [
+    {
+      "status": 200,
+      "ttfbMs": 1452,
+      "firstChunkMs": 1452,
+      "totalMs": 1979,
+      "bytes": 24045,
+      "cache": "miss",
+      "engine": "cosmic-doubao-stream"
+    },
+    {
+      "status": 200,
+      "ttfbMs": 728,
+      "firstChunkMs": 728,
+      "totalMs": 1138,
+      "bytes": 22701,
+      "cache": "miss",
+      "engine": "cosmic-doubao-stream"
+    },
+    {
+      "status": 200,
+      "ttfbMs": 764,
+      "firstChunkMs": 764,
+      "totalMs": 1102,
+      "bytes": 18285,
+      "cache": "miss",
+      "engine": "cosmic-doubao-stream"
+    },
+    {
+      "status": 200,
+      "ttfbMs": 803,
+      "firstChunkMs": 803,
+      "totalMs": 1241,
+      "bytes": 21165,
+      "cache": "miss",
+      "engine": "cosmic-doubao-stream"
+    },
+    {
+      "status": 200,
+      "ttfbMs": 836,
+      "firstChunkMs": 836,
+      "totalMs": 1165,
+      "bytes": 22701,
+      "cache": "miss",
+      "engine": "cosmic-doubao-stream"
+    }
+  ],
+  "ttsCacheHit": [
+    {
+      "status": 200,
+      "ttfbMs": 2,
+      "firstChunkMs": 3,
+      "totalMs": 3,
+      "bytes": 24045,
+      "cache": "hit",
+      "engine": "cosmic-tts-lru-cache"
+    },
+    {
+      "status": 200,
+      "ttfbMs": 3,
+      "firstChunkMs": 3,
+      "totalMs": 3,
+      "bytes": 22701,
+      "cache": "hit",
+      "engine": "cosmic-tts-lru-cache"
+    },
+    {
+      "status": 200,
+      "ttfbMs": 10,
+      "firstChunkMs": 10,
+      "totalMs": 10,
+      "bytes": 18285,
+      "cache": "hit",
+      "engine": "cosmic-tts-lru-cache"
+    },
+    {
+      "status": 200,
+      "ttfbMs": 3,
+      "firstChunkMs": 3,
+      "totalMs": 3,
+      "bytes": 21165,
+      "cache": "hit",
+      "engine": "cosmic-tts-lru-cache"
+    },
+    {
+      "status": 200,
+      "ttfbMs": 2,
+      "firstChunkMs": 2,
+      "totalMs": 2,
+      "bytes": 22701,
+      "cache": "hit",
+      "engine": "cosmic-tts-lru-cache"
+    }
+  ],
+  "ttsLocalMac": [
+    {
+      "ms": 1568,
+      "bytes": 137766
+    },
+    {
+      "ms": 2288,
+      "bytes": 150190
+    },
+    {
+      "ms": 1860,
+      "bytes": 118226
+    },
+    {
+      "ms": 1370,
+      "bytes": 100362
+    },
+    {
+      "ms": 2265,
+      "bytes": 126232
+    }
+  ]
+}

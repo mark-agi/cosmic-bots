@@ -1,0 +1,395 @@
+{
+  "system": "Cosmic Bots v0.1.215",
+  "model": "GPT-6.2-Sol (Ultra)",
+  "split": "heldout_reserve_v2",
+  "stage": "final",
+  "overall": {
+    "passed": 27,
+    "total": 36,
+    "pct": 75.0
+  },
+  "by_track": {
+    "bigcodebench_hard": {
+      "passed": 6,
+      "total": 12,
+      "pct": 50.0
+    },
+    "polyglot_python": {
+      "passed": 6,
+      "total": 8,
+      "pct": 75.0
+    },
+    "polyglot_rust": {
+      "passed": 3,
+      "total": 4,
+      "pct": 75.0
+    },
+    "humaneval_plus": {
+      "passed": 12,
+      "total": 12,
+      "pct": 100.0
+    }
+  },
+  "results": [
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/1039",
+      "passed": false,
+      "settled": true,
+      "duration_s": 276.35,
+      "tool_calls": 13,
+      "tool_errors": 1,
+      "grade_log_tail": "  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/folders/gl/s0nys8x931b8wxw5xzxb0kjw0000gn/T/grade_bcb_zjxt0suf/grade_test.py\", line 106, in test_file_not_found\n    mock_secure_socket.send.assert_called_with(\n  File \"/workspace\", line 940, in assert_called_with\n    raise AssertionError(error_message)\nAssertionError: expected call not found.\nExpected: send(b'File not found')\n  Actual: not called.\n\n----------------------------------------------------------------------\nRan 5 tests in 0.008s\n\nFAILED (failures=3)"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/1085",
+      "passed": true,
+      "settled": true,
+      "duration_s": 122.72,
+      "tool_calls": 7,
+      "tool_errors": 0,
+      "grade_log_tail": " correct count and ordering of words. ... ok\ntest_empty_text (__main__.TestCases.test_empty_text)\nTest the function with an empty string. Expect an empty list and a chart with no bars. ... ok\ntest_punctuation (__main__.TestCases.test_punctuation)\nTest the function with a text containing punctuations. Expect punctuations to be removed. ... ok\ntest_single_word (__main__.TestCases.test_single_word)\nTest the function with a text containing a single word repeated. Expect the word with its count. ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.015s\n\nOK"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/1124",
+      "passed": true,
+      "settled": true,
+      "duration_s": 204.19,
+      "tool_calls": 11,
+      "tool_errors": 1,
+      "grade_log_tail": "test_malformed_url (__main__.TestCases.test_malformed_url) ... ok\ntest_multiple_urls_in_string (__main__.TestCases.test_multiple_urls_in_string) ... ok\ntest_non_existent_website (__main__.TestCases.test_non_existent_website) ... ok\ntest_string_without_urls (__main__.TestCases.test_string_without_urls) ... ok\ntest_url_with_no_title_tag (__main__.TestCases.test_url_with_no_title_tag) ... ok\ntest_valid_url_with_title (__main__.TestCases.test_valid_url_with_title) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nOK"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/124",
+      "passed": false,
+      "settled": true,
+      "duration_s": 156.59,
+      "tool_calls": 11,
+      "tool_errors": 0,
+      "grade_log_tail": "_title (__main__.TestCases.test_plot_title)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/var/folders/gl/s0nys8x931b8wxw5xzxb0kjw0000gn/T/grade_bcb_8d04rg48/grade_test.py\", line 51, in test_plot_title\n    self.assertEqual(ax.get_title(), 'Histogram of Random Numbers')\nAssertionError: 'Distribution of Random Integers' != 'Histogram of Random Numbers'\n- Distribution of Random Integers\n+ Histogram of Random Numbers\n\n\n----------------------------------------------------------------------\nRan 6 tests in 0.062s\n\nFAILED (failures=2)"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/129",
+      "passed": true,
+      "settled": true,
+      "duration_s": 177.3,
+      "tool_calls": 9,
+      "tool_errors": 0,
+      "grade_log_tail": "test_empty_page (__main__.TestCases.test_empty_page) ... ok\ntest_http_error (__main__.TestCases.test_http_error) ... ok\ntest_invalid_url (__main__.TestCases.test_invalid_url) ... ok\ntest_non_html_content (__main__.TestCases.test_non_html_content) ... ok\ntest_return_type (__main__.TestCases.test_return_type) ... ok\ntest_return_type_with_complex_data (__main__.TestCases.test_return_type_with_complex_data) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.005s\n\nOK"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/19",
+      "passed": true,
+      "settled": true,
+      "duration_s": 143.15,
+      "tool_calls": 13,
+      "tool_errors": 0,
+      "grade_log_tail": "t_file_integrity_in_zip (__main__.TestCases.test_file_integrity_in_zip)\nCheck that files zipped are intact and readable. ... ok\ntest_multiple_files_zip (__main__.TestCases.test_multiple_files_zip)\nTest zipping a directory with multiple files. ... ok\ntest_non_existent_directory (__main__.TestCases.test_non_existent_directory)\nTest behavior when the specified directory does not exist. ... ok\ntest_single_file_zip (__main__.TestCases.test_single_file_zip)\nTest zipping a directory with one file. ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.004s\n\nOK"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/274",
+      "passed": false,
+      "settled": true,
+      "duration_s": 247.74,
+      "tool_calls": 13,
+      "tool_errors": 2,
+      "grade_log_tail": "^^\n  File \"/var/folders/gl/s0nys8x931b8wxw5xzxb0kjw0000gn/T/grade_bcb_90b4vw5a/grade_test.py\", line 121, in test_valid_json_request\n    mock_smtp.assert_called_with(self.smtp_server, self.smtp_port)\n  File \"/workspace\", line 940, in assert_called_with\n    raise AssertionError(error_message)\nAssertionError: expected call not found.\nExpected: SMTP('smtp.example.com', 587)\n  Actual: not called.\n\n----------------------------------------------------------------------\nRan 6 tests in 0.004s\n\nFAILED (failures=2)"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/567",
+      "passed": false,
+      "settled": true,
+      "duration_s": 167.61,
+      "tool_calls": 12,
+      "tool_errors": 0,
+      "grade_log_tail": ".assertListEqual(list(ax.get_xticks()), [7])\nAssertionError: Lists differ: [np.float64(6.4), np.float64(6.60000000000[116 chars]005)] != [7]\n\nFirst differing element 0:\nnp.float64(6.4)\n7\n\nFirst list contains 6 additional elements.\nFirst extra element 1:\nnp.float64(6.6000000000000005)\n\n+ [7]\n- [np.float64(6.4),\n-  np.float64(6.6000000000000005),\n-  np.float64(6.800000000000001),\n-  np.float64(7.0),\n-  np.float64(7.2),\n-  np.float64(7.4),\n-  np.float64(7.6000000000000005)]\n\n----------------------------------------------------------------------\nRan 5 tests in 0.009s\n\nFAILED (failures=1, errors=4)"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/636",
+      "passed": false,
+      "settled": true,
+      "duration_s": 108.32,
+      "tool_calls": 10,
+      "tool_errors": 0,
+      "grade_log_tail": "^^^^^^^\n  File \"/var/folders/gl/s0nys8x931b8wxw5xzxb0kjw0000gn/T/grade_bcb_gi0r1ec7/grade_test.py\", line 8, in task_func\n    values = np.random.randint(0, 10, size=(rows, len(COLUMNS)))\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"numpy/random/mtrand.pyx\", line 801, in numpy.random.mtrand.RandomState.randint\n  File \"numpy/random/_bounded_integers.pyx\", line 1343, in numpy.random._bounded_integers._rand_int64\nValueError: negative dimensions are not allowed\n\n----------------------------------------------------------------------\nRan 5 tests in 0.028s\n\nFAILED (errors=1)"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/897",
+      "passed": true,
+      "settled": true,
+      "duration_s": 145.08,
+      "tool_calls": 12,
+      "tool_errors": 1,
+      "grade_log_tail": "test_case_1 (__main__.TestCases.test_case_1) ... ok\ntest_case_2 (__main__.TestCases.test_case_2) ... ok\ntest_case_3 (__main__.TestCases.test_case_3) ... ok\ntest_case_4 (__main__.TestCases.test_case_4) ... ok\ntest_case_5 (__main__.TestCases.test_case_5) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.089s\n\nOK"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/952",
+      "passed": false,
+      "settled": true,
+      "duration_s": 142.09,
+      "tool_calls": 12,
+      "tool_errors": 0,
+      "grade_log_tail": "File \"/var/folders/gl/s0nys8x931b8wxw5xzxb0kjw0000gn/T/grade_bcb_bskub8yo/grade_test.py\", line 16, in task_func\n    tasks = random.choices(task_list, k=n_tasks)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace\", line 467, in choices\n    return [population[floor(random() * n)] for i in _repeat(None, k)]\n            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\nIndexError: list index out of range\n\n----------------------------------------------------------------------\nRan 10 tests in 0.010s\n\nFAILED (errors=1)"
+    },
+    {
+      "track": "bigcodebench_hard",
+      "task_id": "BigCodeBench/999",
+      "passed": true,
+      "settled": true,
+      "duration_s": 130.57,
+      "tool_calls": 8,
+      "tool_errors": 0,
+      "grade_log_tail": "f each category in the CSV file. ... ok\ntest_count_names_data2 (__main__.TestCases.test_count_names_data2)\nTest that the function counts the occurrences of each name in the CSV file. ... ok\ntest_count_names_data3 (__main__.TestCases.test_count_names_data3)\nTest that the function counts the occurrences of each name in the CSV file. ... ok\ntest_non_existent_column (__main__.TestCases.test_non_existent_column)\nTest that the function raises an exception when the specified column does not exist. ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.008s\n\nOK"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/102",
+      "passed": true,
+      "settled": true,
+      "duration_s": 48.63,
+      "tool_calls": 7,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/123",
+      "passed": true,
+      "settled": true,
+      "duration_s": 105.23,
+      "tool_calls": 8,
+      "tool_errors": 1,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/128",
+      "passed": true,
+      "settled": true,
+      "duration_s": 111.87,
+      "tool_calls": 9,
+      "tool_errors": 1,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/130",
+      "passed": true,
+      "settled": true,
+      "duration_s": 67.42,
+      "tool_calls": 6,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/14",
+      "passed": true,
+      "settled": true,
+      "duration_s": 37.42,
+      "tool_calls": 6,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/152",
+      "passed": true,
+      "settled": true,
+      "duration_s": 87.33,
+      "tool_calls": 12,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/16",
+      "passed": true,
+      "settled": true,
+      "duration_s": 29.36,
+      "tool_calls": 5,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/24",
+      "passed": true,
+      "settled": true,
+      "duration_s": 53.16,
+      "tool_calls": 6,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/36",
+      "passed": true,
+      "settled": true,
+      "duration_s": 132.81,
+      "tool_calls": 10,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/4",
+      "passed": true,
+      "settled": true,
+      "duration_s": 137.43,
+      "tool_calls": 9,
+      "tool_errors": 2,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/46",
+      "passed": true,
+      "settled": true,
+      "duration_s": 79.13,
+      "tool_calls": 10,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "humaneval_plus",
+      "task_id": "HumanEval/94",
+      "passed": true,
+      "settled": true,
+      "duration_s": 145.64,
+      "tool_calls": 9,
+      "tool_errors": 0,
+      "grade_log_tail": "HEP_PASS"
+    },
+    {
+      "track": "polyglot_python",
+      "task_id": "beer-song",
+      "passed": true,
+      "settled": true,
+      "duration_s": 73.46,
+      "tool_calls": 10,
+      "tool_errors": 1,
+      "grade_log_tail": "........                                                                 [100%]\n8 passed in 0.00s"
+    },
+    {
+      "track": "polyglot_python",
+      "task_id": "bottle-song",
+      "passed": true,
+      "settled": true,
+      "duration_s": 117.29,
+      "tool_calls": 12,
+      "tool_errors": 1,
+      "grade_log_tail": ".......                                                                  [100%]\n7 passed in 0.00s"
+    },
+    {
+      "track": "polyglot_python",
+      "task_id": "paasio",
+      "passed": false,
+      "settled": true,
+      "duration_s": 195.01,
+      "tool_calls": 17,
+      "tool_errors": 1,
+      "grade_log_tail": "e - Attribu...\nFAILED paasio_test.py::PaasioTest::test_meteredsocket_recv_multiple_chunk - A...\nFAILED paasio_test.py::PaasioTest::test_meteredsocket_recv_once - AttributeEr...\nFAILED paasio_test.py::PaasioTest::test_meteredsocket_recv_under_size - Attri...\nFAILED paasio_test.py::PaasioTest::test_meteredsocket_send_multiple - Attribu...\nFAILED paasio_test.py::PaasioTest::test_meteredsocket_send_once - AttributeEr...\nFAILED paasio_test.py::PaasioTest::test_meteredsocket_send_under_size - Attri...\nFAILED paasio_test.py::PaasioTest::test_meteredsocket_stats_read_only - Attri...\n25 failed in 0.32s"
+    },
+    {
+      "track": "polyglot_python",
+      "task_id": "proverb",
+      "passed": false,
+      "settled": true,
+      "duration_s": 69.7,
+      "tool_calls": 11,
+      "tool_errors": 1,
+      "grade_log_tail": "_added\nFAILED proverb_test.py::ProverbTest::test_an_optional_qualifier_in_the_final_consequences\nFAILED proverb_test.py::ProverbTest::test_four_pieces_modernized - AssertionE...\nFAILED proverb_test.py::ProverbTest::test_full_proverb - AssertionError: 'For...\nFAILED proverb_test.py::ProverbTest::test_one_piece - AssertionError: 'And al...\nFAILED proverb_test.py::ProverbTest::test_three_pieces - AssertionError: 'For...\nFAILED proverb_test.py::ProverbTest::test_two_pieces - AssertionError: 'For w...\nFAILED proverb_test.py::ProverbTest::test_zero_pieces - AssertionError: '' != []\n8 failed in 0.02s"
+    },
+    {
+      "track": "polyglot_python",
+      "task_id": "simple-linked-list",
+      "passed": true,
+      "settled": true,
+      "duration_s": 150.29,
+      "tool_calls": 17,
+      "tool_errors": 2,
+      "grade_log_tail": "....................                                                     [100%]\n20 passed in 0.01s"
+    },
+    {
+      "track": "polyglot_python",
+      "task_id": "variable-length-quantity",
+      "passed": true,
+      "settled": true,
+      "duration_s": 138.99,
+      "tool_calls": 17,
+      "tool_errors": 2,
+      "grade_log_tail": "..........................                                               [100%]\n26 passed in 0.01s"
+    },
+    {
+      "track": "polyglot_python",
+      "task_id": "wordy",
+      "passed": true,
+      "settled": true,
+      "duration_s": 178.67,
+      "tool_calls": 13,
+      "tool_errors": 1,
+      "grade_log_tail": ".........................                                                [100%]\n25 passed in 0.01s"
+    },
+    {
+      "track": "polyglot_python",
+      "task_id": "zipper",
+      "passed": true,
+      "settled": true,
+      "duration_s": 111.31,
+      "tool_calls": 17,
+      "tool_errors": 1,
+      "grade_log_tail": "..............                                                           [100%]\n14 passed in 0.01s"
+    },
+    {
+      "track": "polyglot_rust",
+      "task_id": "decimal",
+      "passed": true,
+      "settled": true,
+      "duration_s": 238.36,
+      "tool_calls": 19,
+      "tool_errors": 2,
+      "grade_log_tail": "running 6 tests\n......\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s\n\n\nrunning 44 tests\n............................................\ntest result: ok. 44 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+    },
+    {
+      "track": "polyglot_rust",
+      "task_id": "luhn-from",
+      "passed": true,
+      "settled": true,
+      "duration_s": 167.14,
+      "tool_calls": 13,
+      "tool_errors": 1,
+      "grade_log_tail": "running 4 tests\n....\ntest result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s\n\n\nrunning 14 tests\n..............\ntest result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+    },
+    {
+      "track": "polyglot_rust",
+      "task_id": "scale-generator",
+      "passed": false,
+      "settled": true,
+      "duration_s": 153.91,
+      "tool_calls": 14,
+      "tool_errors": 1,
+      "grade_log_tail": "\"F\", \"G\", \"A\", \"B\"]\n right: [\"C\", \"D\", \"E\", \"F\", \"G\", \"A\", \"B\", \"C\"]\n\n\nfailures:\n    chromatic_scale_with_flats\n    chromatic_scale_with_sharps\n    dorian_mode\n    enigmatic\n    harmonic_minor\n    hexatonic\n    locrian_mode\n    lydian_mode\n    major_scale_with_flats\n    major_scale_with_sharps\n    minor_scale_with_flats\n    minor_scale_with_sharps\n    mixolydian_mode\n    octatonic\n    pentatonic\n    phrygian_mode\n    simple_major_scale\n\ntest result: FAILED. 0 passed; 17 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nerror: test failed, to rerun pass `--test scale-generator`"
+    },
+    {
+      "track": "polyglot_rust",
+      "task_id": "xorcism",
+      "passed": true,
+      "settled": true,
+      "duration_s": 274.7,
+      "tool_calls": 24,
+      "tool_errors": 1,
+      "grade_log_tail": "running 3 tests\n...\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 77 tests\n.............................................................................\ntest result: ok. 77 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "benchmark": "Active Long-Term Memory Recall v2 — 24-Scenario Objective Evaluation",
+  "version": "Cosmic Bots v0.1.215",
+  "total": 24,
+  "legacyBaselinePassed": 14,
+  "legacyBaselineRate": 58.3,
+  "searchOnlyPassed": 19,
+  "searchOnlyRate": 79.2,
+  "v2Passed": 24,
+  "v2Rate": 100.0,
+  "supersededCount": 4,
+  "latencyMs": {
+    "p50": 1.41,
+    "p95": 1.54
+  },
+  "perTrack": {
+    "implicit_preferences_zero_lexical_overlap": {
+      "total": 4,
+      "legacyBaseline": 2,
+      "searchOnly": 2,
+      "v2": 4
+    },
+    "cross_session_project_continuity": {
+      "total": 4,
+      "legacyBaseline": 3,
+      "searchOnly": 3,
+      "v2": 4
+    },
+    "fact_updates_contradiction_superseding": {
+      "total": 5,
+      "legacyBaseline": 1,
+      "searchOnly": 5,
+      "v2": 5
+    },
+    "distractor_50doc_stress_test": {
+      "total": 4,
+      "legacyBaseline": 3,
+      "searchOnly": 3,
+      "v2": 4
+    },
+    "concise_bilingual_auto_extraction": {
+      "total": 3,
+      "legacyBaseline": 1,
+      "searchOnly": 2,
+      "v2": 3
+    },
+    "scope_acl_privacy_isolation": {
+      "total": 4,
+      "legacyBaseline": 4,
+      "searchOnly": 4,
+      "v2": 4
+    }
+  }
+}
