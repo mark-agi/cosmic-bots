@@ -4,61 +4,24 @@
 
 # Cosmic Bots
 
-### The WeChat-Style Self-Evolving AI Desktop Workspace (macOS · Windows · Linux)
-
-**Add specialized AI friends · Pull them into group chats · Talk in milliseconds · Remember your entire knowledge base forever**
-
-[![Version](https://img.shields.io/badge/Release-v0.1.215-0ea5e9?style=for-the-badge)](https://github.com/mark-agi/cosmic-bots/releases/tag/v0.1.215)
-[![Coding Benchmark](https://img.shields.io/badge/Coding_heldout__final__v4-94.4%25_(34%2F36)-10b981?style=for-the-badge)](#-verified-benchmarks-reproducible)
-[![Memory Recall](https://img.shields.io/badge/Active_Long--Term_Memory-100%25_(24%2F24_·_1.4ms)-6366f1?style=for-the-badge)](#-cosmic-space-knowledge-base--active-long-term-memory)
-[![Voice Routing](https://img.shields.io/badge/Multilingual_Voice-20%2F20_(100%25)-f59e0b?style=for-the-badge)](#-real-time-voice-engine)
-[![Plugins](https://img.shields.io/badge/Real_Executable_Plugins-106-ec4899?style=for-the-badge)](#-106-real-executable-plugins--local-vllm)
-[![License](https://img.shields.io/badge/License-Apache_2.0-slate?style=for-the-badge)](./LICENSE)
+A desktop workspace for conversations, coding, files and collaboration across agents. Connect a hosted model or use Cosmic Factory for local inference.
 
 **English** · [**简体中文**](./README.zh-CN.md) · [**Launch Essay (EN)**](./docs/LAUNCH_ARTICLE_EN.md) · [**首发长文 (中文)**](./docs/LAUNCH_ARTICLE_ZH.md) · [**Reproducible Benchmarks**](./benchmarks/README.md) · [**Website**](https://cosmicagi.cn/software)
 
 </div>
 
----
+## Desktop downloads
 
-## Why We Are So Excited About Cosmic Bots v0.1.215
+[Linux 0.1.222 release](https://github.com/mark-agi/cosmic-bots/releases/tag/v0.1.222) · [Windows and macOS downloads](https://cosmicagi.cn/software)
 
-Most AI tools make you choose between two broken extremes: cold developer CLIs that scare away normal teammates, or stateless web chat windows that forget everything you said yesterday.
+- Debian / Ubuntu · [Cosmic-Bots-0.1.222-amd64.deb](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.222/Cosmic-Bots-0.1.222-amd64.deb) · [SHA-256](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.222/Cosmic-Bots-0.1.222-amd64.deb.sha256)
+- AppImage · [Cosmic-Bots-0.1.222-x86_64.AppImage](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.222/Cosmic-Bots-0.1.222-x86_64.AppImage) · [SHA-256](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.222/Cosmic-Bots-0.1.222-x86_64.AppImage.sha256)
 
-**We built Cosmic Bots to smash that trade-off.** It feels as effortless as **WeChat or WhatsApp** on the surface — add AI friends, drag them into group chats, voice-call them in milliseconds — while running a **self-evolving multi-model agent architecture** underneath that pushes the exact same `GPT-6.2-Sol Ultra` model **+16.7% higher than official ChatGPT Codex CLI**, **+27.8% higher than Claude Code**, and **tied for #1 alongside Antigravity (`34/36 = 94.44%`)** on zero-overlap engineering benchmarks.
+This release covers Linux x86_64. Desktop branding and later fixes are still in testing. Existing packages keep their original names. Check the website for per-platform versions and signing status. C Dive is limited to Apple Silicon Macs.
 
-- **WeChat-Style Multi-Agent Desktop Workspace**: Add specialized AI friends (*Full-Stack Architect, Deep Researcher, Growth Strategist, Voice Companion*), create multi-agent group chats, and sync across your Mac, Windows PC, and Linux machines.
-- **Self-Evolving Agent Framework (`61.1% → 94.4%`)**: Combines a `<25ms` deterministic multi-language spec-contract AST auditor, independent cross-model adversarial blind review, and closed-loop Bayesian causal self-evolution — so your agents genuinely get sharper over time instead of repeating the same bugs.
-- **Knowledge Base + Active Long-Term Memory, Natively Fused (`24/24 = 100%`, P50 `1.41ms`)**: **Cosmic Space** fuses your local documents (PDF, Word, Excel via DuckDB, Markdown, meeting transcripts) directly into every agent's active long-term memory. The longer you use it, the better it knows your taste, ongoing projects, and reversed decisions — automatically.
-- **Real-Time Dual-Model Voice Calls**: Natural on-device + frontier voice conversation with **`20/20 (100%)`** multilingual routing, clean spoken filtering (zero raw markdown read aloud), **`3/3`** spoken reasoning accuracy, and **`100% HTTP 200`** dual-hub CN/Global failover.
-- **Full Native 1M–2M Zero-Truncation Context + "Change the World" Ultra/Max Thinking**: Unlocks genuine maximum reasoning (`GPT-6.2-Sol Ultra`, `Claude Opus 5.5 Max + 128K adaptive thinking`, `Gemini`, `DeepSeek`, plus local **Cosmic vLLM**) with zero silent context cuts.
-- **106 Real Executable Plugins**: Git, Terminal, Docker, Browser automation, SQLite, Office suites, Design tools, Publishing, and Local LLM acceleration — zero fake prompt-wrapper shells.
+## Archived benchmarks and screenshots
 
-<p align="center">
-  <img src="./assets/ui-chat-desktop.png" alt="Cosmic Bots v0.1.215 WeChat-style Desktop Workspace" width="100%" />
-  <br />
-  <em>Cosmic Bots v0.1.215 — WeChat-style AI friends, multi-agent group chats, active long-term memory recall, and millisecond voice calls in one calm desktop app.</em>
-</p>
-
----
-
-## Download for Desktop (macOS · Windows · Linux)
-
-All three desktop platforms are available directly on [**GitHub Releases (`v0.1.215`)**](https://github.com/mark-agi/cosmic-bots/releases/tag/v0.1.215) as well as our Global and China high-speed CDN mirrors.
-
-| Platform | Architecture / Package | Version | Size | GitHub Release | Direct Global CDN | China Mirror | SHA-256 |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **macOS** | Apple Silicon (`arm64.dmg`) | **`v0.1.215`** | 310.8 MB | [GitHub `.dmg`](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.215/Cosmic-Bots-0.1.215-arm64.dmg) | [Global CDN](https://cosmicagi.cn/downloads/cosmic-bots-macos-arm64.dmg) | [CN Mirror](https://cosmicapi.cn/downloads/cosmic-bots-macos-arm64.dmg) | `1c799ffc...49f3b67e7` |
-| **macOS** | Intel (`x64.dmg`) | **`v0.1.215`** | 325.1 MB | [GitHub `.dmg`](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.215/Cosmic-Bots-0.1.215-x64.dmg) | [Global CDN](https://cosmicagi.cn/downloads/cosmic-bots-macos-x64.dmg) | [CN Mirror](https://cosmicapi.cn/downloads/cosmic-bots-macos-x64.dmg) | `72d6e92e...c558aa0237` |
-| **Windows** | 64-bit Installer (`setup.exe`) | `v0.1.206` | 265.9 MB | [GitHub `.exe`](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.215/Cosmic-Bots-0.1.206-windows-x64-setup.exe) | [Global CDN](https://cosmicagi.cn/downloads/cosmic-bots-windows-x64-setup.exe) | [CN Mirror](https://cosmicapi.cn/downloads/cosmic-bots-windows-x64-setup.exe) | `5ccf3d95...3cad8118a7` |
-| **Linux** | Debian / Ubuntu (`.deb`) | `v0.1.206` | 333.9 MB | [GitHub `.deb`](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.215/Cosmic-Bots-0.1.206-linux-x64.deb) | [Global CDN](https://cosmicagi.cn/downloads/cosmic-bots-linux-x64.deb) | [CN Mirror](https://cosmicapi.cn/downloads/cosmic-bots-linux-x64.deb) | `8ef7b1ce...50e2a9bc61a` |
-| **Linux** | Universal (`.AppImage`) | `v0.1.189` | 311.0 MB | [GitHub `.AppImage`](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.215/Cosmic-Bots-0.1.189-linux-x64.AppImage) | [Global CDN](https://cosmicagi.cn/downloads/cosmic-bots-linux-x64.AppImage) | [CN Mirror](https://cosmicapi.cn/downloads/cosmic-bots-linux-x64.AppImage) | `fcc6e38e...52b1c8a5c9` |
-
-> Full 64-char SHA-256 checksums are published in [`RELEASE_NOTES_v0.1.215.md`](./RELEASE_NOTES_v0.1.215.md).
-
----
-
-## Verified Benchmarks (Reproducible)
+The following sections document the v0.1.215 test suite and feature set. Results depend on the model, tool permissions and context size. They do not establish performance on extended tasks or memory across sessions.
 
 Zero cherry-picked clips. Every score below is backed by raw per-task JSON logs inside [`benchmarks/results/`](./benchmarks/results/), executed in isolated temporary sandboxes and graded strictly by official hidden unit tests.
 
@@ -164,18 +127,18 @@ Built-in real-time voice calls pair instant conversational responsiveness with s
 
 ---
 
-## 106 Real Executable Plugins & Local vLLM
+## 106 Real Executable Plugins & Local Cosmic Factory
 
-Zero prompt-only filler plugins. Cosmic Bots includes **106 real executable plugins**, full **MCP**, a built-in **Skills Marketplace**, and seamless pairing with **Cosmic vLLM** for local GPU / Apple Silicon inference:
+Zero prompt-only filler plugins. Cosmic Bots includes **106 real executable plugins**, full **MCP**, a built-in **Skills Marketplace**, and seamless pairing with **Cosmic Factory** for local GPU / Apple Silicon inference:
 
 <p align="center">
   <img src="./assets/ui-plugins-106.png" alt="Cosmic Bots Plugins, MCP, and Skills Ecosystem" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/ui-cosmic-vllm.png" alt="Cosmic vLLM Local Inference Workstation" width="100%" />
+  <img src="./assets/ui-cosmic-vllm.png" alt="Cosmic Factory Local Inference Workstation" width="100%" />
   <br />
-  <em>Seamless integration with Cosmic vLLM — automatic MoE GPU/RAM offloading + local Apple Silicon MLX powering offline chat and the 204ms Voice Fast-Talker.</em>
+  <em>Seamless integration with Cosmic Factory — automatic MoE GPU/RAM offloading + local Apple Silicon MLX powering offline chat and the 204ms Voice Fast-Talker.</em>
 </p>
 
 ---

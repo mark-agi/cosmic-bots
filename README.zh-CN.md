@@ -2,64 +2,26 @@
 
 <img src="./assets/cosmic-logo.svg" alt="Cosmic Bots" width="76" height="76" />
 
-# Cosmic Bots
+# 奇点智能体 · Cosmic Bots
 
-### 像微信一样顺手的自主进化 AI 桌面工作空间（macOS · Windows · Linux）
-
-**加 AI 好友 · 拉多 Agent 群聊 · 毫秒级实时语音 · 知识库与长期记忆原生融合**
-
-[![版本](https://img.shields.io/badge/最新版本-v0.1.215-0ea5e9?style=for-the-badge)](https://github.com/mark-agi/cosmic-bots/releases/tag/v0.1.215)
-[![代码基准](https://img.shields.io/badge/代码实测_final__v4-94.4%25_(34%2F36)-10b981?style=for-the-badge)](#-全量可复现实测数据)
-[![主动长期记忆](https://img.shields.io/badge/主动长期记忆-100%25_(24%2F24_·_1.4ms)-6366f1?style=for-the-badge)](#-cosmic-space知识库与主动长期记忆原生融合)
-[![多语种语音](https://img.shields.io/badge/多语种实时语音-20%2F20_(100%25)-f59e0b?style=for-the-badge)](#-实时双模型语音通话引擎)
-[![真实插件](https://img.shields.io/badge/真实可执行插件-106_款-ec4899?style=for-the-badge)](#-106-款真实可执行插件与本地算力引擎)
-[![开源协议](https://img.shields.io/badge/License-Apache_2.0-slate?style=for-the-badge)](./LICENSE)
+在一个桌面工作台里管理对话、编程任务、文件和多智能体协作。可连接云端模型或使用奇点工厂运行本地模型。
 
 [**English**](./README.md) · **简体中文** · [**英文首发长文**](./docs/LAUNCH_ARTICLE_EN.md) · [**中文首发长文**](./docs/LAUNCH_ARTICLE_ZH.md) · [**可复现基准仓库**](./benchmarks/README.md) · [**官网下载**](https://cosmicagi.cn/software)
 
 </div>
 
----
+## 桌面下载
 
-## 为什么我们对 Cosmic Bots v0.1.215 这么兴奋？
+[Linux 0.1.222 发行说明](./RELEASE_NOTES_v0.1.222.md) · [Windows 和 macOS 官网下载](https://cosmicagi.cn/software)
 
-过去一年的 AI 工具几乎都卡在两个极端：要么是满屏黑框的极客命令行，普通人看一眼就劝退；要么是每次新开窗口就“彻底失忆”的网页对话框，聊完即焚。
+- Debian / Ubuntu · [Cosmic-Bots-0.1.222-amd64.deb](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.222/Cosmic-Bots-0.1.222-amd64.deb) · [SHA-256](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.222/Cosmic-Bots-0.1.222-amd64.deb.sha256)
+- AppImage · [Cosmic-Bots-0.1.222-x86_64.AppImage](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.222/Cosmic-Bots-0.1.222-x86_64.AppImage) · [SHA-256](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.222/Cosmic-Bots-0.1.222-x86_64.AppImage.sha256)
 
-**我们做了 Cosmic Bots，就是为了把这两件事彻底打通：**
-表面上，它像**微信或 WhatsApp** 一样轻快自然——加专属 AI 好友、拉多 Agent 群聊、右下角一键毫秒级语音通话；但在引擎底层，我们打磨出一套**自主进化的多模型 Agent 架构**——在**完全同一颗 `GPT-6.2-Sol Ultra`** 上，把复杂工程通过率从官方 ChatGPT Codex CLI 的 `77.8%` 直接拉到 **`94.4%`（34/36）**，领先 Claude Code **`+27.8%`**，正面追平 Antigravity（`Gemini 4 Neon`）！
+此次发行仅覆盖 Linux x86_64。桌面端改名与后续修复仍在验证，现有安装包保留原名称。各平台版本和签名状态请以官网为准。C Dive 仅面向 Apple 芯片 Mac。
 
-- **像微信一样养自己的 AI 团队**：把“全栈架构师”“深度调研官”“增长内容官”“语音随行助手”加为好友，随手拉进多 Agent 群聊协作，全面覆盖 **macOS / Windows / Linux** 三大桌面系统。
-- **自主进化工程框架（`61.1% → 94.4%`）**：融合 `<25ms` 多语言确定性契约 AST 静态审计、独立跨模型隔离盲审对抗评审，以及闭环贝叶斯因果规则自进化——不是靠写死提示词，而是真的会随使用持续进化、越用越强。
-- **知识库 × 主动长期记忆原生融合（`24/24 = 100.0%`，P50 `1.41ms`）**：**Cosmic Space 记忆空间**把个人文件知识库（PDF / Word / Excel 自动转本地 DuckDB 表格零算术幻觉 / Markdown / 会议纪要）与主动长期记忆融成同一套大脑——你用得越久，它越懂你的审美、项目进度与最新拍板结论。
-- **实时双模型语音通话**：端侧瞬时开口 + 前沿大模型后台深度推理与工具调用，20 轮多语种实测路由 **`20/20（100%）`**、纯口语过滤 **`20/20`**、口头逻辑推理 **`3/3`**，国内/海外双节点容灾 **`100% HTTP 200`**。
-- **原生 1M–2M 绝不截断上下文 +「改变世界」满血档位**：彻底解锁 `GPT-6.2-Sol Ultra`、`Claude Opus 5.5 Max + 128K 自适应思考`、`Gemini`、`DeepSeek` 与本地 **Cosmic vLLM** 的原生最大上下文与满血推理强度。
-- **106 款真实可执行插件**：全部真跑工具链（Git、终端、Docker、浏览器自动化、SQLite、Office 套件、设计、内容分发、本地算力引擎），零空壳提示词插件。
+## 历史测试与界面记录
 
-<p align="center">
-  <img src="./assets/ui-chat-desktop.png" alt="Cosmic Bots v0.1.215 桌面端主界面" width="100%" />
-  <br />
-  <em>Cosmic Bots v0.1.215 桌面实机界面：左侧 AI 好友与多 Agent 群聊一目了然，对话自动召回长期记忆，右下角一键毫秒级语音通话。</em>
-</p>
-
----
-
-## 三大桌面系统安装包直接下载（macOS · Windows · Linux）
-
-三大系统客户端已同步发布至 [**GitHub Releases（`v0.1.215`）**](https://github.com/mark-agi/cosmic-bots/releases/tag/v0.1.215) 与全球 / 国内双高速镜像：
-
-| 平台 | 架构 / 格式 | 版本 | 体积 | GitHub Release 直下 | 官网全球直链 | 国内高速镜像 | SHA-256（前/后片段） |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **macOS** | Apple Silicon（`arm64.dmg`） | **`v0.1.215`** | 310.8 MB | [GitHub `.dmg`](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.215/Cosmic-Bots-0.1.215-arm64.dmg) | [全球直链](https://cosmicagi.cn/downloads/cosmic-bots-macos-arm64.dmg) | [国内镜像](https://cosmicapi.cn/downloads/cosmic-bots-macos-arm64.dmg) | `1c799ffc...49f3b67e7` |
-| **macOS** | Intel（`x64.dmg`） | **`v0.1.215`** | 325.1 MB | [GitHub `.dmg`](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.215/Cosmic-Bots-0.1.215-x64.dmg) | [全球直链](https://cosmicagi.cn/downloads/cosmic-bots-macos-x64.dmg) | [国内镜像](https://cosmicapi.cn/downloads/cosmic-bots-macos-x64.dmg) | `72d6e92e...c558aa0237` |
-| **Windows** | 64 位安装包（`setup.exe`） | `v0.1.206` | 265.9 MB | [GitHub `.exe`](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.215/Cosmic-Bots-0.1.206-windows-x64-setup.exe) | [全球直链](https://cosmicagi.cn/downloads/cosmic-bots-windows-x64-setup.exe) | [国内镜像](https://cosmicapi.cn/downloads/cosmic-bots-windows-x64-setup.exe) | `5ccf3d95...3cad8118a7` |
-| **Linux** | Debian / Ubuntu（`.deb`） | `v0.1.206` | 333.9 MB | [GitHub `.deb`](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.215/Cosmic-Bots-0.1.206-linux-x64.deb) | [全球直链](https://cosmicagi.cn/downloads/cosmic-bots-linux-x64.deb) | [国内镜像](https://cosmicapi.cn/downloads/cosmic-bots-linux-x64.deb) | `8ef7b1ce...50e2a9bc61a` |
-| **Linux** | 通用版（`.AppImage`） | `v0.1.189` | 311.0 MB | [GitHub `.AppImage`](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.215/Cosmic-Bots-0.1.189-linux-x64.AppImage) | [全球直链](https://cosmicagi.cn/downloads/cosmic-bots-linux-x64.AppImage) | [国内镜像](https://cosmicapi.cn/downloads/cosmic-bots-linux-x64.AppImage) | `fcc6e38e...52b1c8a5c9` |
-
-> 完整 64 位 SHA-256 校验值见 [`RELEASE_NOTES_v0.1.215.md`](./RELEASE_NOTES_v0.1.215.md)。
-
----
-
-## 全量可复现实测数据
+下文归档了 v0.1.215 的任务集、功能说明与截图。结果适用于当时的模型和任务。更换模型、工具权限和上下文长度会改变表现。长期执行和跨会话记忆需要另行验证。
 
 不剪精选视频、不挑简单题。每一项跑分都对应 [`benchmarks/results/`](./benchmarks/results/) 中的原始逐题 JSON，克隆仓库后一行命令即可全量验算：
 
@@ -154,16 +116,16 @@ python3 benchmarks/summarize_results.py
 
 ## 106 款真实可执行插件与本地算力引擎
 
-内置 **106 款真实可执行插件**、完整 **MCP**、**Skill 技能市场**，并原生协同 **Cosmic vLLM** 本地 GPU / Apple Silicon 推理引擎：
+内置 **106 款真实可执行插件**、完整 **MCP**、**Skill 技能市场**，并原生协同 **奇点工厂** 本地 GPU / Apple Silicon 推理引擎：
 
 <p align="center">
   <img src="./assets/ui-plugins-106.png" alt="Cosmic Bots 更多生态：插件、MCP 与 Skill 技能市场" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/ui-cosmic-vllm.png" alt="Cosmic vLLM 本地大模型引擎工作台" width="100%" />
+  <img src="./assets/ui-cosmic-vllm.png" alt="奇点工厂 本地大模型引擎工作台" width="100%" />
   <br />
-  <em>原生协同 Cosmic vLLM — 全自动 MoE 显存/内存分层与 Apple Silicon MLX，离线驱动对话与 204ms 语音快嘴模型。</em>
+  <em>原生协同 奇点工厂 — 全自动 MoE 显存/内存分层与 Apple Silicon MLX，离线驱动对话与 204ms 语音快嘴模型。</em>
 </p>
 
 ---
