@@ -12,12 +12,14 @@ A desktop workspace for conversations, coding, files and collaboration across ag
 
 ## Desktop downloads
 
-[Linux 0.1.222 release](https://github.com/mark-agi/cosmic-bots/releases/tag/v0.1.222) · [Windows and macOS downloads](https://cosmicagi.cn/software)
+[Cosmic Bots 0.2.18 release notes](./RELEASE_NOTES_v0.2.18.md) · [Official website (incl. Windows mirror)](https://cosmicagi.cn/software)
 
-- Debian / Ubuntu · [Cosmic-Bots-0.1.222-amd64.deb](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.222/Cosmic-Bots-0.1.222-amd64.deb) · [SHA-256](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.222/Cosmic-Bots-0.1.222-amd64.deb.sha256)
-- AppImage · [Cosmic-Bots-0.1.222-x86_64.AppImage](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.222/Cosmic-Bots-0.1.222-x86_64.AppImage) · [SHA-256](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.222/Cosmic-Bots-0.1.222-x86_64.AppImage.sha256)
+- macOS (Apple Silicon) · [Cosmic-Bots-0.2.18-arm64.dmg](https://github.com/mark-agi/cosmic-bots/releases/download/v0.2.18/Cosmic-Bots-0.2.18-arm64.dmg) · [SHA-256](https://github.com/mark-agi/cosmic-bots/releases/download/v0.2.18/Cosmic-Bots-0.2.18-arm64.dmg.sha256)
+- macOS (Intel) · [Cosmic-Bots-0.2.18-x64.dmg](https://github.com/mark-agi/cosmic-bots/releases/download/v0.2.18/Cosmic-Bots-0.2.18-x64.dmg) · [SHA-256](https://github.com/mark-agi/cosmic-bots/releases/download/v0.2.18/Cosmic-Bots-0.2.18-x64.dmg.sha256)
+- Linux AppImage (x86_64) · [Cosmic-Bots-0.2.18-x86_64.AppImage](https://github.com/mark-agi/cosmic-bots/releases/download/v0.2.18/Cosmic-Bots-0.2.18-x86_64.AppImage) · [SHA-256](https://github.com/mark-agi/cosmic-bots/releases/download/v0.2.18/Cosmic-Bots-0.2.18-x86_64.AppImage.sha256)
+- Linux Debian / Ubuntu (amd64) · [Cosmic-Bots-0.2.18-amd64.deb](https://github.com/mark-agi/cosmic-bots/releases/download/v0.2.18/Cosmic-Bots-0.2.18-amd64.deb) · [SHA-256](https://github.com/mark-agi/cosmic-bots/releases/download/v0.2.18/Cosmic-Bots-0.2.18-amd64.deb.sha256)
 
-This release covers Linux x86_64. Desktop branding and later fixes are still in testing. Existing packages keep their original names. Check the website for per-platform versions and signing status. C Dive is limited to Apple Silicon Macs.
+This release covers macOS (Apple Silicon & Intel) and Linux x86_64 (AppImage & DEB). Windows installer sources are synced and will be attached once a Windows build host is online. Check the website for per-platform versions and signing status. C Dive is limited to Apple Silicon Macs.
 
 ## Archived benchmarks and screenshots
 

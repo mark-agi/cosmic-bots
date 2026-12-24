@@ -2,7 +2,7 @@
 
 <img src="./assets/cosmic-logo.svg" alt="Cosmic Bots" width="76" height="76" />
 
-# 奇点智能体 · Cosmic Bots
+# 奇点 · Cosmic Bots
 
 在一个桌面工作台里管理对话、编程任务、文件和多智能体协作。可连接云端模型或使用奇点工厂运行本地模型。
 
@@ -12,12 +12,14 @@
 
 ## 桌面下载
 
-[Linux 0.1.222 发行说明](./RELEASE_NOTES_v0.1.222.md) · [Windows 和 macOS 官网下载](https://cosmicagi.cn/software)
+[Cosmic Bots 0.2.18 发行说明](./RELEASE_NOTES_v0.2.18.md) · [官网下载（含 Windows 镜像）](https://cosmicagi.cn/software)
 
-- Debian / Ubuntu · [Cosmic-Bots-0.1.222-amd64.deb](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.222/Cosmic-Bots-0.1.222-amd64.deb) · [SHA-256](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.222/Cosmic-Bots-0.1.222-amd64.deb.sha256)
-- AppImage · [Cosmic-Bots-0.1.222-x86_64.AppImage](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.222/Cosmic-Bots-0.1.222-x86_64.AppImage) · [SHA-256](https://github.com/mark-agi/cosmic-bots/releases/download/v0.1.222/Cosmic-Bots-0.1.222-x86_64.AppImage.sha256)
+- macOS (Apple Silicon) · [Cosmic-Bots-0.2.18-arm64.dmg](https://github.com/mark-agi/cosmic-bots/releases/download/v0.2.18/Cosmic-Bots-0.2.18-arm64.dmg) · [SHA-256](https://github.com/mark-agi/cosmic-bots/releases/download/v0.2.18/Cosmic-Bots-0.2.18-arm64.dmg.sha256)
+- macOS (Intel) · [Cosmic-Bots-0.2.18-x64.dmg](https://github.com/mark-agi/cosmic-bots/releases/download/v0.2.18/Cosmic-Bots-0.2.18-x64.dmg) · [SHA-256](https://github.com/mark-agi/cosmic-bots/releases/download/v0.2.18/Cosmic-Bots-0.2.18-x64.dmg.sha256)
+- Linux AppImage (x86_64) · [Cosmic-Bots-0.2.18-x86_64.AppImage](https://github.com/mark-agi/cosmic-bots/releases/download/v0.2.18/Cosmic-Bots-0.2.18-x86_64.AppImage) · [SHA-256](https://github.com/mark-agi/cosmic-bots/releases/download/v0.2.18/Cosmic-Bots-0.2.18-x86_64.AppImage.sha256)
+- Linux Debian / Ubuntu (amd64) · [Cosmic-Bots-0.2.18-amd64.deb](https://github.com/mark-agi/cosmic-bots/releases/download/v0.2.18/Cosmic-Bots-0.2.18-amd64.deb) · [SHA-256](https://github.com/mark-agi/cosmic-bots/releases/download/v0.2.18/Cosmic-Bots-0.2.18-amd64.deb.sha256)
 
-此次发行仅覆盖 Linux x86_64。桌面端改名与后续修复仍在验证，现有安装包保留原名称。各平台版本和签名状态请以官网为准。C Dive 仅面向 Apple 芯片 Mac。
+此次发行覆盖 macOS（Apple Silicon / Intel）与 Linux x86_64（AppImage / DEB）。Windows 版本源码已同步，待 Windows 构建机上线后补充发布。各平台版本和签名状态请以官网为准。C Dive 仅面向 Apple 芯片 Mac。
 
 ## 历史测试与界面记录
 
